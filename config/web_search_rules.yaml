@@ -1,0 +1,20 @@
+enabled_default: false
+provider: ollama_web_search
+endpoint: https://ollama.com/api/web_search
+max_queries_default: 5
+max_results_per_query_default: 5
+allowed_agent_uses:
+  - market_analysis
+  - seo_strategy
+  - business_viability
+strict_rules:
+  - La recherche web est un enrichissement, pas une source de vérité automatique.
+  - Les faits du brief client restent prioritaires sur les snippets web.
+  - Les informations web doivent être présentées comme sources externes à valider.
+  - Les agents ne doivent pas inventer d'information absente du brief ou des résultats web.
+  - Aucune publication ni action marketing externe n'est effectuée.
+  - Aucun conseil juridique, fiscal, comptable ou financier personnalisé.
+reporting:
+  save_json: outputs/web_research_report.json
+  save_markdown: outputs/web_research_report.md
+  source_id_prefix: WEB

@@ -1,0 +1,39 @@
+{
+  "validation_status": "APPROVED",
+  "items_to_validate": [
+    "Nom officiel de la marque (ex. Flam’ Nature)",
+    "Type d’offre (product vs service)",
+    "Objectif prioritaire (ex. augmenter le CA, améliorer la conversion, développer la notoriété, SEO)",
+    "Âge de l’entreprise (année de création)",
+    "Forme juridique de l’entreprise",
+    "Nombre de fondateurs et répartition du capital",
+    "Proposition de valeur différenciante (ex. parfum de Grasse, fabrication locale)",
+    "Marge moyenne attendue sur les bougies",
+    "Objectifs financiers à 1 an et à 3‑5 ans (CA, EBITDA, etc.)",
+    "Date prévue du point mort (break‑even)",
+    "Budget marketing mensuel et annuel",
+    "Ciblage détaillé (géographique, démographique, sectoriel, niche)",
+    "Personas détaillés (profil, problèmes, motivations)",
+    "Charte graphique (couleurs, typographies, logo)",
+    "Canaux en ligne actuellement utilisés (site, réseaux sociaux, marketplace)",
+    "CRM utilisé le cas échéant",
+    "Outils d’analyse marketing (Google Analytics, Search Console, etc.)",
+    "Nombre de contacts dans la base de données"
+  ],
+  "points_requiring_human_decision": [
+    "Confirmer et corriger la contradiction sur le champ brand_identity.brand_name (actuellement \"Nom du fichier\")",
+    "Reclasser l’offre en tant que produit plutôt que service",
+    "Définir clairement l’objectif prioritaire parmi les options proposées",
+    "Valider les hypothèses de travail actuellement listées comme \"hypothèse à valider\"",
+    "Approuver ou refuser les recommandations simplifiées proposées en l’absence de données complètes"
+  ],
+  "available_actions": [
+    "approve",
+    "request_revision",
+    "reject"
+  ],
+  "revision_prompt_template": "Veuillez compléter les informations manquantes du brief :\\n- Nom officiel de la marque : ______\\n- Type d’offre (product/service) : ______\\n- Objectif prioritaire (ex. augmenter le CA, améliorer la conversion, notoriété, SEO) : ______\\n- Année de création de l’entreprise : ______\\n- Forme juridique : ______\\n- Nombre de fondateurs et répartition du capital : ______\\n- Proposition de valeur différenciante : ______\\n- Marge moyenne attendue sur les bougies : ______\\n- Objectifs financiers à 1 an et à 3‑5 ans (CA, etc.) : ______\\n- Date prévue du point mort (break‑even) : ______\\n- Budget marketing mensuel et annuel : ______\\n- Ciblage détaillé (géographique, démographique, sectoriel, niche) : ______\\n- Description détaillée des personas : ______\\n- Charte graphique (couleurs, typographies, logo) : ______\\n- Canaux en ligne actuellement utilisés : ______\\n- CRM utilisé (le cas échéant) : ______\\n- Outils d’analyse marketing (Google Analytics, Search Console, etc.) : ______\\n- Nombre de contacts dans la base de données : ______\\nMerci de fournir ces éléments afin de pouvoir finaliser la stratégie marketing.",
+  "human_validation_required": true,
+  "human_decision": "approve",
+  "validated_at": "2026-05-13T15:54:49.398953+00:00"
+}

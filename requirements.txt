@@ -1,0 +1,8 @@
+crewai==1.11.1
+litellm>=1.77.0,<2.0.0
+python-dotenv>=1.0.1
+PyYAML>=6.0.2
+pydantic>=2.7.0
+pdfplumber>=0.11.4
+markdown>=3.6
+playwright>=1.45.0

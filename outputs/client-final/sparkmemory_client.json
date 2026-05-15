@@ -1,0 +1,46 @@
+{
+  "brand_name": "betinchess",
+  "brand_values": [
+    "non renseigné dans le brief"
+  ],
+  "tone_of_voice": "professionnel de jeux en ligne",
+  "mandatory_keywords": [
+    "échec rémunéré"
+  ],
+  "forbidden_keywords": [
+    "paris sportif"
+  ],
+  "allowed_claims": [
+    "service de parties d'échecs en ligne avec prime au vainqueur",
+    "prix moyen de l'offre : 25 €",
+    "marge moyenne de 2 € par partie",
+    "site disponible sur https://betonchess.online"
+  ],
+  "forbidden_claims": [
+    "résultats garantis",
+    "première position Google garantie",
+    "chiffre d'affaires garanti",
+    "ROI garanti",
+    "publication automatique sans validation",
+    "bénéfice médical garanti",
+    "croissance garantie",
+    "prédire précisément le chiffre d'affaires",
+    "remplacer un expert-comptable",
+    "remplacer un avocat",
+    "garantir des leads",
+    "lancer des campagnes Ads avancées",
+    "paris sportif"
+  ],
+  "target_customer_summary": "Joueurs d'échecs français en ligne, amateurs de jeux en ligne, recherchant des parties d'échecs rémunérées avec une prime à la victoire.",
+  "business_constraints": [
+    "slogan non fourni",
+    "identité visuelle (logo, couleurs, typographies) non disponible",
+    "aucune base email ni CRM, aucun contact client enregistré",
+    "budget marketing mensuel et annuel indiqué à 0 (à préciser)",
+    "pas de plan de financement ni de levée de fonds prévue",
+    "forme juridique et répartition du capital non renseignées",
+    "point mort (break‑even) non estimé et délai inconnu",
+    "mots‑clés obligatoires : \"échec rémunéré\" ; mots‑clés interdits : \"paris sportif\""
+  ],
+  "memory_confidence_score": 0.8
+}

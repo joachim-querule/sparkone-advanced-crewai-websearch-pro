@@ -1,0 +1,75 @@
+{
+  "validation_status": "WAITING_APPROVAL",
+  "items_to_validate": [
+    {
+      "type": "clarification_question",
+      "description": "Quelle est la date précise ou la période prévue pour le lancement du site e‑commerce ou de la prochaine campagne ?"
+    },
+    {
+      "type": "clarification_question",
+      "description": "Pouvez‑vous confirmer le degré de validation du product‑market‑fit (ex. % de clients satisfaits, tests réalisés, etc.) ?"
+    },
+    {
+      "type": "clarification_question",
+      "description": "Quel est le stade exact du produit actuellement (MVP, produit viable, phase de croissance, etc.) ?"
+    },
+    {
+      "type": "clarification_question",
+      "description": "Quel est le format de la marge moyenne indiquée (montant net en euros ou pourcentage) ?"
+    },
+    {
+      "type": "clarification_question",
+      "description": "Quel produit ou quelle gamme phare doit être mise en avant (bougies à base de cire de colza, bougies aux huiles essentielles, etc.) ?"
+    },
+    {
+      "type": "clarification_question",
+      "description": "Quel budget marketing réel est disponible (au‑delà de l’indication 0 €) pour financer les actions prévues ?"
+    },
+    {
+      "type": "clarification_question",
+      "description": "Une identité visuelle (logo, palette de couleurs, typographies) sera‑t‑elle fournie ou doit‑elle être créée ultérieurement ?"
+    },
+    {
+      "type": "clarification_question",
+      "description": "Validez‑vous les hypothèses de croissance du marché et d’opportunités (programme d’abonnement, partenariats B2B) avant mise en œuvre ?"
+    },
+    {
+      "type": "hypothèse_à_valider",
+      "description": "Le stade « market_validated » correspond à un produit déjà viable sur le marché."
+    },
+    {
+      "type": "hypothèse_à_valider",
+      "description": "Le produit‑marché est partiellement validé malgré le champ product_market_fit_validated à false."
+    },
+    {
+      "type": "hypothèse_à_valider",
+      "description": "La marge moyenne de 10 € représente un montant net en euros et non un pourcentage."
+    },
+    {
+      "type": "hypothèse_à_valider",
+      "description": "La gamme phare correspond aux bougies artisanales à base de cire de colza et aux bougies aux huiles essentielles."
+    },
+    {
+      "type": "hypothèse_à_valider",
+      "description": "La date de lancement du site e‑commerce ou de la prochaine campagne sera définie prochainement."
+    }
+  ],
+  "points_requiring_human_decision": [
+    {
+      "decision": "Approuver le plan d’actions gratuites et à faible coût (mise à jour des métadonnées, création FAQ, optimisation images, newsletters, calendrier social)."
+    },
+    {
+      "decision": "Rejeter ou reporter les actions jugées trop ambitieuses ou nécessitant un budget non disponible (CDN/minification, CRM, campagnes publicitaires payantes, création d’identité visuelle, programme d’abonnement, partenariats B2B)."
+    },
+    {
+      "decision": "Confirmer ou ajuster les hypothèses et clarifications listées dans les items_to_validate avant de finaliser le livrable."
+    }
+  ],
+  "available_actions": [
+    "approve",
+    "request_revision",
+    "reject"
+  ],
+  "revision_prompt_template": "Veuillez fournir les informations manquantes ou confirmer les hypothèses suivantes :\n- Date précise ou période de lancement du site/e‑commerce.\n- Degré de validation du product‑market‑fit (pourcentage, retours clients, tests).\n- Stade exact du produit (MVP, produit viable, phase de croissance, etc.).\n- Format de la marge moyenne (montant € ou pourcentage).\n- Produit ou gamme phare à mettre en avant.\n- Budget marketing réel disponible.\n- Disponibilité ou plan de création d’une identité visuelle.\n- Validation des hypothèses de croissance (programme d’abonnement, partenariats).\nMerci de répondre point par point afin que nous puissions finaliser le plan d’action.",
+  "human_validation_required": true
+}

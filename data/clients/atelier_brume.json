@@ -1,0 +1,143 @@
+{
+  "brand_identity": {
+    "brand_name": "Atelier Brume",
+    "website": "",
+    "slogan": "Des bougies artisanales pour ralentir",
+    "main_activity": "Création de bougies parfumées artisanales et coffrets cadeaux pour particuliers et concept stores",
+    "company_age": "Projet en pré-lancement"
+  },
+  "project_status": {
+    "is_launched": false,
+    "launch_date": "",
+    "milestones": [
+      "Tests de parfums réalisés",
+      "Prototype packaging créé",
+      "Premiers retours entourage collectés"
+    ]
+  },
+  "development_stage": {
+    "stage": "concept",
+    "product_market_fit_validated": false,
+    "customer_feedback": [
+      "Les senteurs boisées plaisent",
+      "Le prix acceptable reste flou",
+      "Le packaging est perçu comme qualitatif"
+    ]
+  },
+  "legal_status": {
+    "legal_form": "Micro-entreprise prévue",
+    "number_of_founders": 1,
+    "capital_distribution": "Fondatrice unique"
+  },
+  "marketing_business_goals": {
+    "three_month_goals": [
+      "Préparer le lancement e-commerce",
+      "Tester 3 offres coffrets",
+      "Créer une première audience Instagram"
+    ],
+    "main_product_or_service": "Bougies parfumées artisanales et coffrets cadeaux premium accessibles",
+    "targeting": {
+      "geographic": "France métropolitaine",
+      "demographic": "Femmes et hommes 25-45 ans sensibles à la décoration et au cadeau artisanal",
+      "sector": "Décoration, bien-être, cadeaux artisanaux",
+      "niche": "Personnes cherchant un cadeau sensoriel élégant et artisanal"
+    },
+    "priority_objective": "awareness"
+  },
+  "offers_value_proposition": {
+    "offer_type": "product",
+    "offer_lifecycle_stage": "launch",
+    "differentiating_value_proposition": "Bougies artisanales en petites séries, univers poétique, parfums travaillés et packaging soigné.",
+    "average_price": 29,
+    "average_margin": "Non calculée précisément"
+  },
+  "financial_goals": {
+    "one_year_revenue_target": 25000,
+    "three_to_five_year_revenue_target": 90000,
+    "break_even_estimated": false,
+    "break_even_deadline": "",
+    "monthly_marketing_budget": 150,
+    "annual_marketing_budget": 1800,
+    "fundraising_planned": false,
+    "fundraising_amount": 0,
+    "fundraising_purpose": "",
+    "starting_funds": {
+      "personal_contribution": 3500,
+      "initial_capital": 0,
+      "loans": 0,
+      "grants": 0
+    }
+  },
+  "targets_personas": {
+    "ideal_customer_profiles": [
+      "Acheteur de cadeaux artisanaux",
+      "Amateur de décoration chaleureuse",
+      "Concept store local cherchant des créations originales"
+    ],
+    "problems_solved": [
+      "Difficulté à trouver un cadeau élégant",
+      "Envie de créer une ambiance chez soi",
+      "Besoin de produits artisanaux différenciants"
+    ],
+    "buying_motivations": [
+      "Offrir un objet beau et sensoriel",
+      "Soutenir l’artisanat",
+      "Créer un rituel de détente"
+    ],
+    "distinct_targets": [
+      "Particuliers cadeaux",
+      "Amateurs déco",
+      "Concept stores"
+    ]
+  },
+  "tone_style_branding": {
+    "communication_tone": "Poétique, doux, artisanal, premium accessible",
+    "visual_identity_available": false,
+    "colors": [
+      "ivoire",
+      "brun fumé",
+      "rose poudré"
+    ],
+    "typographies": [],
+    "logo_available": false,
+    "mandatory_keywords": [
+      "artisanal",
+      "parfum",
+      "ambiance",
+      "coffret",
+      "petite série"
+    ],
+    "forbidden_keywords": [
+      "luxe absolu",
+      "parfum thérapeutique",
+      "effet garanti"
+    ]
+  },
+  "online_presence_tools": {
+    "channels_used": [
+      "Instagram"
+    ],
+    "email_database_available": false,
+    "crm_used": "",
+    "number_of_contacts": 0,
+    "marketing_analytics_tools": []
+  },
+  "resources_content_inspirations": {
+    "existing_content": [
+      "Photos prototypes",
+      "Moodboard packaging"
+    ],
+    "documents_to_analyze": [],
+    "competitors_or_inspirations": [
+      "Marques de bougies artisanales",
+      "Concept stores déco"
+    ],
+    "previous_marketing_results": "Aucun résultat marketing historique : projet non lancé.",
+    "lessons_learned": "Les retours sont qualitatifs mais encore limités à l’entourage.",
+    "absolute_restrictions": [
+      "Ne pas promettre d’effet thérapeutique",
+      "Ne pas copier les marques inspirationnelles",
+      "Ne pas survaloriser les bénéfices bien-être"
+    ]
+  }
+}

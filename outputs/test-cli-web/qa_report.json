@@ -1,0 +1,194 @@
+{
+  "feasibility_check": {
+    "feasibility_score": 60,
+    "realistic_actions": [
+      {
+        "action": "Valider la proposition de valeur, le ton bienveillant et les mots‑clés obligatoires avec le client",
+        "type": "gratuit",
+        "délai": "Semaine 1"
+      },
+      {
+        "action": "Tester l’accroche héro « Bougies parfumées 100 % végétales, l’élégance éco‑responsable » sur la page d’accueil",
+        "type": "gratuit",
+        "délai": "Semaine 1"
+      },
+      {
+        "action": "Mettre à jour les balises <title> et <meta description> des pages catégories et fiches produit avec les mots‑clés obligatoires",
+        "type": "gratuit",
+        "délai": "Semaine 2"
+      },
+      {
+        "action": "Créer une page FAQ contenant les réponses aux questions fréquentes (composition, durabilité, parfums) et ajouter le balisage schema.org FAQ",
+        "type": "gratuit",
+        "délai": "Semaine 2"
+      },
+      {
+        "action": "Optimiser les noms de fichiers et les attributs alt des images produit en y intégrant les mots‑clés",
+        "type": "gratuit",
+        "délai": "Semaine 2"
+      },
+      {
+        "action": "Soumettre le sitemap XML à Google Search Console et vérifier le rapport de couverture",
+        "type": "gratuit",
+        "délai": "Semaine 2"
+      },
+      {
+        "action": "Produire les premiers contenus sociaux (images, carrousels, courtes vidéos) à partir des trois piliers éditoriaux et les programmer sur Facebook",
+        "type": "gratuit",
+        "délai": "Semaine 3"
+      },
+      {
+        "action": "Envoyer une newsletter hebdomadaire à la base de 600 contacts avec le récapitulatif des posts et une offre promotionnelle",
+        "type": "gratuit",
+        "délai": "Semaine 1 & 2 (newsletter du dimanche)"
+      },
+      {
+        "action": "Créer un compte Google My Business (si présence physique ou atelier) pour améliorer le référencement local",
+        "type": "gratuit",
+        "délai": "Semaine 3"
+      },
+      {
+        "action": "Collecter les premiers retours qualitatifs (taux d’ouverture email, réactions Facebook, questions FAQ) et ajuster le message",
+        "type": "gratuit",
+        "délai": "Semaine 4"
+      }
+    ],
+    "too_ambitious_actions": [
+      {
+        "action": "Mettre en place un CDN, minifier CSS/JS et optimiser les Core Web Vitals avec des outils payants",
+        "raison": "Nécessite des compétences techniques et/ou un budget non renseigné"
+      },
+      {
+        "action": "Développer ou intégrer un CRM complet et automatiser le remarketing",
+        "raison": "Absence de CRM et budget nul"
+      },
+      {
+        "action": "Lancer des campagnes publicitaires payantes (Facebook Ads, Google Ads)",
+        "raison": "Budget marketing indiqué à 0 €"
+      },
+      {
+        "action": "Créer une identité visuelle (logo, palette de couleurs, typographies) avec un designer externe",
+        "raison": "Pas de budget alloué et aucune ressource graphique fournie"
+      },
+      {
+        "action": "Déployer un programme d’abonnement mensuel ou un partenariat B2B avec des boutiques décoratives",
+        "raison": "Hypothèse à valider, nécessite étude de faisabilité et ressources supplémentaires"
+      }
+    ],
+    "budget_risks": [
+      "Le brief indique un budget marketing de 0 €, ce qui rend impossible toute action nécessitant un investissement (publicité, outils SEO premium, création graphique externe).",
+      "Absence de budget déclaré pour le développement technique (optimisation vitesse, schema.org, CDN) peut bloquer la mise en œuvre de ces améliorations."
+    ],
+    "simplified_recommendations": [
+      "Se concentrer sur les actions gratuites ou à très faible coût : mise à jour des métadonnées, création d’une FAQ, optimisation des images, utilisation d’un plugin SEO gratuit (ex. Yoast SEO).",
+      "Utiliser la base email existante (600 contacts) pour des campagnes de mailing simples via un service gratuit (Mailchimp free tier).",
+      "Publier quotidiennement sur Facebook selon le calendrier éditorial de deux semaines, en réutilisant les mêmes visuels et textes adaptés.",
+      "Prioriser la clarification de l’offre sur le site (pages catégories claires, description produit concise) avant d’ajouter de nouvelles fonctionnalités.",
+      "Reporter les actions techniques avancées (CDN, minification, audit SEO complet) à une phase ultérieure lorsque un budget sera disponible."
+    ],
+    "sparkone_scope_respected": true
+  },
+  "brand_guardian_qa": {
+    "qa_score": 85,
+    "status": "approved",
+    "brief_alignment": "Le livrable respecte l’ensemble des informations fournies dans le brief client : il reprend les objectifs à 3 mois (clarifier l’offre, améliorer la conversion, mettre en place une stratégie SEO), la cible (femmes 35‑55 ans en France), le positionnement produit (bougies 100 % végétales à base de cire de colza, parfums d’essences de grasse, huiles essentielles), le slogan, le site web, les contraintes budgétaires (budget marketing indiqué à 0 €), les canaux existants (Facebook) et la base email (600 contacts). Les mots‑clés obligatoires sont intégrés dans les recommandations SEO et copywriting, le mot‑clé interdit « cire d'abeille » est évité. Les sections omises par les guardrails (legal_status, resources_content_inspirations) n’ont pas été inventées. Les hypothèses sont clairement signalées comme « hypothèse à valider ».",
+    "brand_alignment": "Le ton employé est bienveillant, naturel et rassurant, conforme au ton de marque indiqué. Les valeurs supposées (écologie, artisanat, bienveillance, naturel) sont reprises comme hypothèses à valider. Les claims utilisés sont ceux autorisés dans la SparkMemory (fabriqué à partir de cire végétale (colza), produit 100 % végétal, artisanat français, sans ingrédients d'origine animale, parfums issus d'essences de grasse, produit écologique, convient comme cadeau décoratif). Aucun mot interdit n’est présent. L’identité visuelle n’est pas développée, ce qui est cohérent avec l’absence de logo, couleurs et typographies dans le brief.",
+    "detected_risks": [
+      "Budget marketing non renseigné (indiqué 0 €) : risque de limitation des actions SEO et d’acquisition.",
+      "Contradiction entre le champ product_market_fit_validated (false) et la mention d’une validation partielle dans le brief.",
+      "Stade de développement peu clair (market_validated) : nécessite clarification (MVP, produit viable, phase de croissance).",
+      "Marge moyenne exprimée uniquement en texte (« 10 euros ») sans préciser s’il s’agit d’un montant net ou d’un pourcentage.",
+      "Absence d’identité visuelle (logo, couleurs, typographies) pouvant affecter la cohérence graphique.",
+      "Présence digitale limitée à Facebook : risque de visibilité insuffisante auprès de la cible.",
+      "Date de lancement du site e‑commerce ou de la prochaine campagne non précisée, ce qui complique la planification."
+    ],
+    "unjustified_claims": [],
+    "forbidden_elements_detected": [],
+    "recommended_improvements": [
+      "Clarifier la date précise ou la période prévue pour le lancement du site e‑commerce ou de la prochaine campagne.",
+      "Confirmer le degré de validation du product‑market‑fit (pourcentage de clients satisfaits, tests réalisés, etc.).",
+      "Préciser le stade exact du produit (MVP, produit viable, phase de croissance, etc.).",
+      "Définir le format de la marge moyenne (montant net en euros ou pourcentage).",
+      "Valider l’hypothèse que la gamme phare correspond aux bougies à base de cire de colza et aux bougies aux huiles essentielles.",
+      "Élaborer une identité visuelle (logo, palette de couleurs, typographies) ou préciser qu’elle sera fournie ultérieurement.",
+      "Évaluer le budget marketing réel disponible et ajuster les priorités d’action en conséquence.",
+      "Valider les hypothèses de croissance du marché et d’opportunités (ex. programme d’abonnement, partenariats) avant mise en œuvre."
+    ],
+    "human_validation_required": true
+  },
+  "human_validation_preparation": {
+    "validation_status": "WAITING_APPROVAL",
+    "items_to_validate": [
+      {
+        "type": "clarification_question",
+        "description": "Quelle est la date précise ou la période prévue pour le lancement du site e‑commerce ou de la prochaine campagne ?"
+      },
+      {
+        "type": "clarification_question",
+        "description": "Pouvez‑vous confirmer le degré de validation du product‑market‑fit (ex. % de clients satisfaits, tests réalisés, etc.) ?"
+      },
+      {
+        "type": "clarification_question",
+        "description": "Quel est le stade exact du produit actuellement (MVP, produit viable, phase de croissance, etc.) ?"
+      },
+      {
+        "type": "clarification_question",
+        "description": "Quel est le format de la marge moyenne indiquée (montant net en euros ou pourcentage) ?"
+      },
+      {
+        "type": "clarification_question",
+        "description": "Quel produit ou quelle gamme phare doit être mise en avant (bougies à base de cire de colza, bougies aux huiles essentielles, etc.) ?"
+      },
+      {
+        "type": "clarification_question",
+        "description": "Quel budget marketing réel est disponible (au‑delà de l’indication 0 €) pour financer les actions prévues ?"
+      },
+      {
+        "type": "clarification_question",
+        "description": "Une identité visuelle (logo, palette de couleurs, typographies) sera‑t‑elle fournie ou doit‑elle être créée ultérieurement ?"
+      },
+      {
+        "type": "clarification_question",
+        "description": "Validez‑vous les hypothèses de croissance du marché et d’opportunités (programme d’abonnement, partenariats B2B) avant mise en œuvre ?"
+      },
+      {
+        "type": "hypothèse_à_valider",
+        "description": "Le stade « market_validated » correspond à un produit déjà viable sur le marché."
+      },
+      {
+        "type": "hypothèse_à_valider",
+        "description": "Le produit‑marché est partiellement validé malgré le champ product_market_fit_validated à false."
+      },
+      {
+        "type": "hypothèse_à_valider",
+        "description": "La marge moyenne de 10 € représente un montant net en euros et non un pourcentage."
+      },
+      {
+        "type": "hypothèse_à_valider",
+        "description": "La gamme phare correspond aux bougies artisanales à base de cire de colza et aux bougies aux huiles essentielles."
+      },
+      {
+        "type": "hypothèse_à_valider",
+        "description": "La date de lancement du site e‑commerce ou de la prochaine campagne sera définie prochainement."
+      }
+    ],
+    "points_requiring_human_decision": [
+      {
+        "decision": "Approuver le plan d’actions gratuites et à faible coût (mise à jour des métadonnées, création FAQ, optimisation images, newsletters, calendrier social)."
+      },
+      {
+        "decision": "Rejeter ou reporter les actions jugées trop ambitieuses ou nécessitant un budget non disponible (CDN/minification, CRM, campagnes publicitaires payantes, création d’identité visuelle, programme d’abonnement, partenariats B2B)."
+      },
+      {
+        "decision": "Confirmer ou ajuster les hypothèses et clarifications listées dans les items_to_validate avant de finaliser le livrable."
+      }
+    ],
+    "available_actions": [
+      "approve",
+      "request_revision",
+      "reject"
+    ],
+    "revision_prompt_template": "Veuillez fournir les informations manquantes ou confirmer les hypothèses suivantes :\n- Date précise ou période de lancement du site/e‑commerce.\n- Degré de validation du product‑market‑fit (pourcentage, retours clients, tests).\n- Stade exact du produit (MVP, produit viable, phase de croissance, etc.).\n- Format de la marge moyenne (montant € ou pourcentage).\n- Produit ou gamme phare à mettre en avant.\n- Budget marketing réel disponible.\n- Disponibilité ou plan de création d’une identité visuelle.\n- Validation des hypothèses de croissance (programme d’abonnement, partenariats).\nMerci de répondre point par point afin que nous puissions finaliser le plan d’action.",
+    "human_validation_required": true
+  }
+}

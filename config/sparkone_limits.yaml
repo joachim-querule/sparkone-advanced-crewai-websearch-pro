@@ -1,0 +1,39 @@
+offer_name: "SparkOne Advanced"
+offer_type: "Forfait d'activation et structuration marketing"
+positioning: "Prototype de diagnostic marketing IA pour TPE, indépendants, artisans et petites entreprises."
+
+allowed_scope:
+  - "Analyse du brief client complet"
+  - "Détection d'informations manquantes ou incohérentes"
+  - "Synthèse stratégique"
+  - "Mini-analyse marché qualitative"
+  - "Positionnement et message commercial"
+  - "Recommandations SEO initiales"
+  - "Idées de contenus sociaux"
+  - "Plan d'action marketing 30 jours"
+  - "Lecture business simplifiée et prudente"
+  - "Contrôle qualité IA"
+  - "Préparation à la validation humaine"
+
+forbidden_scope:
+  - "Publication automatique sur WordPress, Instagram, Meta, Google Ads ou CRM"
+  - "Gestion Ads avancée"
+  - "Automatisation marketing complète"
+  - "Prédiction de chiffre d'affaires"
+  - "Promesse de performance garantie"
+  - "Analyse concurrentielle lourde"
+  - "Décision commerciale sans validation humaine"
+  - "Conseil juridique, fiscal, comptable ou financier personnalisé"
+
+business_rules:
+  no_publishable_content_without_human_validation: true
+  no_external_action: true
+  sparkone_is_activation_offer: true
+  ai_transparency_required: true
+  sparkmemory_must_be_respected: true
+
+validation_statuses:
+  - "WAITING_APPROVAL"
+  - "APPROVED"
+  - "REVISION_REQUESTED"
+  - "REJECTED"

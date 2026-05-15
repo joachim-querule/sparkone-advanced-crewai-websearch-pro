@@ -1,0 +1,154 @@
+{
+  "brand_identity": {
+    "brand_name": "Studio Luna Pilates",
+    "website": "https://studioluna.example",
+    "slogan": "Bouger mieux, respirer mieux",
+    "main_activity": "Studio de Pilates reformer et coaching mobilité pour actifs urbains",
+    "company_age": "6 mois"
+  },
+  "project_status": {
+    "is_launched": true,
+    "launch_date": "2025-09-01",
+    "milestones": [
+      "Ouverture du studio",
+      "Premiers abonnements mensuels",
+      "Planning de cours en ligne",
+      "Compte Instagram actif"
+    ]
+  },
+  "development_stage": {
+    "stage": "mvp",
+    "product_market_fit_validated": false,
+    "customer_feedback": [
+      "Les cours découverte convertissent bien",
+      "Les créneaux du soir sont très demandés",
+      "Les offres d’abonnement manquent de clarté"
+    ]
+  },
+  "legal_status": {
+    "legal_form": "SASU",
+    "number_of_founders": 1,
+    "capital_distribution": "Fondatrice unique à 100%"
+  },
+  "marketing_business_goals": {
+    "three_month_goals": [
+      "Remplir 60% des créneaux hebdomadaires",
+      "Vendre 30 abonnements mensuels",
+      "Structurer une présence Instagram locale"
+    ],
+    "main_product_or_service": "Abonnements Pilates reformer et cours collectifs premium en petit groupe",
+    "targeting": {
+      "geographic": "Besançon centre et périphérie proche",
+      "demographic": "Femmes et hommes actifs de 28 à 55 ans",
+      "sector": "Bien-être, sport santé, remise en forme premium",
+      "niche": "Actifs cherchant un accompagnement postural qualitatif sans salle de sport classique"
+    },
+    "priority_objective": "direct_conversion"
+  },
+  "offers_value_proposition": {
+    "offer_type": "service",
+    "offer_lifecycle_stage": "launch",
+    "differentiating_value_proposition": "Cours en petit groupe, approche pédagogique et accompagnement postural personnalisé.",
+    "average_price": 89,
+    "average_margin": "Marge variable selon remplissage des cours"
+  },
+  "financial_goals": {
+    "one_year_revenue_target": 65000,
+    "three_to_five_year_revenue_target": 180000,
+    "break_even_estimated": false,
+    "break_even_deadline": "",
+    "monthly_marketing_budget": 400,
+    "annual_marketing_budget": 4800,
+    "fundraising_planned": false,
+    "fundraising_amount": 0,
+    "fundraising_purpose": "",
+    "starting_funds": {
+      "personal_contribution": 18000,
+      "initial_capital": 3000,
+      "loans": 25000,
+      "grants": 0
+    }
+  },
+  "targets_personas": {
+    "ideal_customer_profiles": [
+      "Active de 35 ans cherchant une pratique premium",
+      "Personne reprenant le sport progressivement",
+      "Profession libérale voulant améliorer posture et bien-être"
+    ],
+    "problems_solved": [
+      "Manque de motivation en salle classique",
+      "Besoin d’encadrement technique",
+      "Douleurs liées à la posture de travail"
+    ],
+    "buying_motivations": [
+      "Se sentir mieux dans son corps",
+      "Être accompagné par une experte",
+      "Intégrer une routine bien-être durable"
+    ],
+    "distinct_targets": [
+      "Actifs urbains",
+      "Femmes 30-50 ans",
+      "Professions libérales"
+    ]
+  },
+  "tone_style_branding": {
+    "communication_tone": "Calme, premium, pédagogique, rassurant",
+    "visual_identity_available": true,
+    "colors": [
+      "bleu nuit",
+      "crème",
+      "doré discret"
+    ],
+    "typographies": [
+      "Sans-serif élégante",
+      "Serif fine pour titres"
+    ],
+    "logo_available": true,
+    "mandatory_keywords": [
+      "pilates",
+      "posture",
+      "mobilité",
+      "respiration",
+      "accompagnement"
+    ],
+    "forbidden_keywords": [
+      "transformation garantie",
+      "corps parfait",
+      "résultat miracle"
+    ]
+  },
+  "online_presence_tools": {
+    "channels_used": [
+      "Site vitrine",
+      "Instagram",
+      "Google Business Profile"
+    ],
+    "email_database_available": false,
+    "crm_used": "Aucun",
+    "number_of_contacts": 0,
+    "marketing_analytics_tools": [
+      "Google Analytics"
+    ]
+  },
+  "resources_content_inspirations": {
+    "existing_content": [
+      "Photos du studio",
+      "Vidéos courtes d’exercices",
+      "Témoignages de premières clientes"
+    ],
+    "documents_to_analyze": [
+      "Grille tarifaire 2026"
+    ],
+    "competitors_or_inspirations": [
+      "Studios Pilates premium",
+      "Studios yoga locaux"
+    ],
+    "previous_marketing_results": "Les vidéos pédagogiques génèrent plus de sauvegardes que les photos seules.",
+    "lessons_learned": "Les prospects ont besoin de comprendre la différence entre Pilates classique et reformer.",
+    "absolute_restrictions": [
+      "Ne pas promettre de guérison",
+      "Ne pas utiliser un discours médical",
+      "Ne pas culpabiliser le corps"
+    ]
+  }
+}

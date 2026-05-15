@@ -1,0 +1,915 @@
+- id: brief_intake_analysis
+  agent: Brief_Intake_Analyst
+  description: 'Analyse le brief client complet ci-dessous.
+
+
+    Brief client complet :
+
+    $brief_json
+
+
+    Règles SparkOne :
+
+    $limits_json
+
+
+    Tu dois :
+
+    1. vérifier la présence des 11 grandes sections ;
+
+    2. identifier les champs vides ;
+
+    3. repérer les réponses trop vagues ;
+
+    4. repérer les contradictions évidentes ;
+
+    5. produire une note de complétude sur 100 ;
+
+    6. recommander les questions prioritaires à poser au client.
+
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+
+    RÈGLE SPÉCIALE BRIEF INTAKE :
+
+    - Ne mets pas dans incomplete_sections les sections listées dans analysis_guardrails.omitted_sections.
+
+    - Si une question concerne une section exclue, ne la mets pas dans priority_clarification_questions sauf si elle est indispensable
+    pour comprendre l''offre.
+
+    - Si le questionnaire est simplifié, le score doit refléter seulement les questions réellement posées.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"brief_completion_score\": 78,\n  \"complete_sections\": [],\n  \"incomplete_sections\"\
+    : [],\n  \"unclear_answers\": [],\n  \"detected_contradictions\": [],\n  \"priority_clarification_questions\": [],\n \
+    \ \"can_start_strategy\": true\n}\n"
+- id: client_context_synthesis
+  agent: Client_Context_Synthesizer
+  context:
+  - brief_intake_analysis
+  description: 'Transforme le brief client en synthèse claire et exploitable pour les autres crews.
+
+
+    Brief client :
+
+    $brief_json
+
+
+    Analyse de complétude précédente : utilise le contexte de tâche.
+
+
+    Tu dois résumer l''identité, le stade du projet, les objectifs marketing/business,
+
+    les cibles, les contraintes et les hypothèses de travail.
+
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"company_summary\": \"\",\n  \"project_stage_summary\": \"\",\n  \"main_business_goals\"\
+    : [],\n  \"main_marketing_goals\": [],\n  \"target_summary\": \"\",\n  \"constraints_summary\": [],\n  \"working_assumptions\"\
+    : [],\n  \"strategic_risks_from_missing_data\": []\n}\n"
+- id: sparkmemory_build
+  agent: SparkMemory_Builder
+  context:
+  - brief_intake_analysis
+  - client_context_synthesis
+  description: 'Crée une SparkMemory client simulée à partir du brief et du contexte.
+
+
+    Brief client :
+
+    $brief_json
+
+
+    Règles de marque complémentaires :
+
+    $brand_rules_markdown
+
+
+    Claims interdits génériques :
+
+    $forbidden_claims_json
+
+
+    Tu dois extraire l''ADN de marque, les valeurs, le ton, les mots-clés obligatoires,
+
+    les mots interdits, les promesses autorisées et les promesses interdites.
+
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"brand_name\": \"\",\n  \"brand_values\": [],\n  \"tone_of_voice\": \"\",\n  \"mandatory_keywords\"\
+    : [],\n  \"forbidden_keywords\": [],\n  \"allowed_claims\": [],\n  \"forbidden_claims\": [],\n  \"target_customer_summary\"\
+    : \"\",\n  \"business_constraints\": [],\n  \"memory_confidence_score\": 0\n}\n"
+- id: market_analysis
+  agent: Market_Analyst
+  description: 'Produis l''analyse marché SparkOne à partir du brief, de la synthèse et de la SparkMemory.
+
+
+    Brief client :
+
+    $brief_json
+
+
+    Sorties Brief Intelligence Crew :
+
+    $brief_outputs_json
+
+
+    SparkMemory :
+
+    $sparkmemory_json
+
+
+    Décision stratégique :
+
+    $strategy_decision_json
+
+
+    Tu dois analyser le secteur, les segments clients, les douleurs, motivations,
+
+    opportunités, risques et produire une mini-SWOT. Distingue les faits des hypothèses.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+
+
+    Recherche web contrôlée disponible :
+
+    $web_research_json
+
+
+    RÈGLES WEB STRICTES :
+
+    - Si web_research.enabled=true, utilise les résultats web uniquement comme complément au brief.
+
+    - Ne transforme jamais un extrait web en certitude : écris "selon la recherche web contrôlée" ou "hypothèse à valider".
+
+    - Si tu utilises un résultat web, renseigne si possible une clé source_ids_used avec les identifiants WEB-XXX utilisés.
+
+    - Si web_research.enabled=false ou si aucune source n''est exploitable, n''invente pas de données marché/SEO/concurrentielles.
+
+    - Ne cite jamais une URL absente du bloc web_research.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"market_summary\": \"\",\n  \"target_segments\": [],\n  \"customer_pains\": [],\n\
+    \  \"buying_motivations\": [],\n  \"opportunities\": [],\n  \"risks\": [],\n  \"mini_swot\": {\n    \"strengths\": [],\n\
+    \    \"weaknesses\": [],\n    \"opportunities\": [],\n    \"threats\": []\n  }\n}\n\nInclure aussi si pertinent :\n{\n\
+    \  \"source_ids_used\": [\"WEB-001\"]\n}\n"
+- id: seo_strategy
+  agent: SEO_Strategist
+  context:
+  - market_analysis
+  description: 'Produis une première stratégie SEO adaptée au stade du client.
+
+
+    Brief client :
+
+    $brief_json
+
+
+    Sorties Brief Intelligence Crew :
+
+    $brief_outputs_json
+
+
+    SparkMemory :
+
+    $sparkmemory_json
+
+
+    Limites SparkOne :
+
+    $limits_json
+
+
+    Tu dois proposer 5 à 10 mots-clés prioritaires, intentions, pages recommandées,
+
+    idées de contenus, quick wins et une priorité SEO sur 30 jours. Adapte selon la présence ou non d''un site.
+
+    Ne promets aucune position Google.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+
+    RÈGLE SPÉCIALE SEO :
+
+    - Chaque intent doit contenir une seule valeur parmi : informational, commercial, transactional, navigational.
+
+    - Les mots-clés doivent être en français correct, sauf nom de marque.
+
+    - Pas de promesse de classement Google.
+
+
+
+    Recherche web contrôlée disponible :
+
+    $web_research_json
+
+
+    RÈGLES WEB STRICTES :
+
+    - Si web_research.enabled=true, utilise les résultats web uniquement comme complément au brief.
+
+    - Ne transforme jamais un extrait web en certitude : écris "selon la recherche web contrôlée" ou "hypothèse à valider".
+
+    - Si tu utilises un résultat web, renseigne si possible une clé source_ids_used avec les identifiants WEB-XXX utilisés.
+
+    - Si web_research.enabled=false ou si aucune source n''est exploitable, n''invente pas de données marché/SEO/concurrentielles.
+
+    - Ne cite jamais une URL absente du bloc web_research.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"priority_keywords\": [\n    {\"keyword\": \"\", \"intent\": \"informational\", \"\
+    priority\": \"low | medium | high\"}\n  ],\n  \"recommended_pages\": [],\n  \"content_ideas\": [],\n  \"quick_wins\":\
+    \ [],\n  \"thirty_day_seo_priority\": \"\"\n}\n\nInclure aussi si pertinent :\n{\n  \"source_ids_used\": [\"WEB-001\"\
+    ]\n}\n"
+- id: copywriting_positioning
+  agent: Copywriter_Positioning_Expert
+  context:
+  - market_analysis
+  - seo_strategy
+  description: 'Clarifie le positionnement, la promesse et le message commercial.
+
+
+    Brief client :
+
+    $brief_json
+
+
+    SparkMemory obligatoire à respecter :
+
+    $sparkmemory_json
+
+
+    Tu dois reformuler l''offre, clarifier la proposition de valeur, identifier le problème principal,
+
+    produire une accroche, rédiger une section héro, proposer 3 angles de communication
+
+    et respecter le ton ainsi que les interdits de la SparkMemory.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+
+    RÈGLE SPÉCIALE COPYWRITING :
+
+    - Évite les promesses de santé, de performance ou de supériorité non prouvées.
+
+    - Toute accroche doit rester prudente, crédible et validable.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"value_proposition\": \"\",\n  \"main_message\": \"\",\n  \"hero_headline\": \"\"\
+    ,\n  \"hero_subheadline\": \"\",\n  \"cta\": \"\",\n  \"communication_angles\": [],\n  \"storybrand_logic\": {\n    \"\
+    hero\": \"\",\n    \"problem\": \"\",\n    \"guide\": \"\",\n    \"plan\": \"\",\n    \"call_to_action\": \"\",\n    \"\
+    success\": \"\",\n    \"failure_to_avoid\": \"\"\n  }\n}\n"
+- id: social_content_plan
+  agent: Social_Content_Planner
+  context:
+  - market_analysis
+  - seo_strategy
+  - copywriting_positioning
+  description: 'Transforme la stratégie en idées de contenus pour réseaux sociaux.
+
+
+    Brief client :
+
+    $brief_json
+
+
+    SparkMemory :
+
+    $sparkmemory_json
+
+
+    Limites SparkOne :
+
+    $limits_json
+
+
+    Tu dois proposer 3 piliers éditoriaux, 10 idées de posts, 5 exemples de posts courts,
+
+    un calendrier éditorial sur 2 semaines et les formats adaptés. Aucun contenu n''est publiable sans validation humaine.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+
+    RÈGLE SPÉCIALE SOCIAL CONTENT :
+
+    - Ne recopie pas le livrable SEO et ne recopie pas le livrable copywriting.
+
+    - Tu dois obligatoirement retourner les clés : content_pillars, post_ideas, sample_posts, two_week_calendar, format_recommendations.
+
+    - N''ajoute pas les clés priority_keywords, recommended_pages, value_proposition ou hero_headline dans ce livrable.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"content_pillars\": [],\n  \"post_ideas\": [],\n  \"sample_posts\": [\n    {\"title\"\
+    : \"\", \"caption\": \"\", \"cta\": \"\"}\n  ],\n  \"two_week_calendar\": [\n    {\"day\": \"\", \"format\": \"\", \"\
+    topic\": \"\", \"goal\": \"\"}\n  ],\n  \"format_recommendations\": []\n}\n"
+- id: business_model_analysis
+  agent: Business_Model_Analyst
+  description: 'Analyse la cohérence entre l''offre, le prix, la marge, les objectifs de chiffre d''affaires et le budget
+    marketing.
+
+
+    Brief client :
+
+    $brief_json
+
+
+    Sorties Brief Intelligence Crew :
+
+    $brief_outputs_json
+
+
+    Règles : tu ne remplaces pas un expert-comptable, un avocat ou un conseiller financier.
+
+    Tu formules une lecture prudente, des incohérences éventuelles et des questions.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+
+
+    Recherche web contrôlée disponible :
+
+    $web_research_json
+
+
+    RÈGLES WEB STRICTES :
+
+    - Si web_research.enabled=true, utilise les résultats web uniquement comme complément au brief.
+
+    - Ne transforme jamais un extrait web en certitude : écris "selon la recherche web contrôlée" ou "hypothèse à valider".
+
+    - Si tu utilises un résultat web, renseigne si possible une clé source_ids_used avec les identifiants WEB-XXX utilisés.
+
+    - Si web_research.enabled=false ou si aucune source n''est exploitable, n''invente pas de données marché/SEO/concurrentielles.
+
+    - Ne cite jamais une URL absente du bloc web_research.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"business_model_summary\": \"\",\n  \"average_price_analysis\": \"\",\n  \"margin_analysis\"\
+    : \"\",\n  \"revenue_goal_consistency\": \"\",\n  \"marketing_budget_consistency\": \"\",\n  \"business_risks\": [],\n\
+    \  \"recommended_questions\": []\n}\n\nInclure aussi si pertinent :\n{\n  \"source_ids_used\": [\"WEB-001\"]\n}\n"
+- id: offer_maturity_analysis
+  agent: Offer_Maturity_Analyst
+  context:
+  - business_model_analysis
+  description: 'Analyse si l''offre est en lancement, croissance ou maturité, puis adapte les recommandations marketing.
+
+
+    Brief client :
+
+    $brief_json
+
+
+    SparkMemory :
+
+    $sparkmemory_json
+
+
+    Tu dois identifier la phase de vie de l''offre, vérifier si la communication est adaptée,
+
+    proposer les priorités marketing selon la maturité et éviter les recommandations trop avancées.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+
+
+    Recherche web contrôlée disponible :
+
+    $web_research_json
+
+
+    RÈGLES WEB STRICTES :
+
+    - Si web_research.enabled=true, utilise les résultats web uniquement comme complément au brief.
+
+    - Ne transforme jamais un extrait web en certitude : écris "selon la recherche web contrôlée" ou "hypothèse à valider".
+
+    - Si tu utilises un résultat web, renseigne si possible une clé source_ids_used avec les identifiants WEB-XXX utilisés.
+
+    - Si web_research.enabled=false ou si aucune source n''est exploitable, n''invente pas de données marché/SEO/concurrentielles.
+
+    - Ne cite jamais une URL absente du bloc web_research.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"offer_lifecycle_stage\": \"launch | growth | maturity\",\n  \"maturity_analysis\"\
+    : \"\",\n  \"recommended_marketing_focus\": \"\",\n  \"what_to_avoid_now\": [],\n  \"next_validation_steps\": []\n}\n"
+- id: brand_guardian_qa
+  agent: Brand_Guardian_QA
+  description: 'Vérifie la cohérence de tous les livrables avec le brief et la SparkMemory.
+
+
+    Brief client :
+
+    $brief_json
+
+
+    SparkMemory :
+
+    $sparkmemory_json
+
+
+    Rapport consolidé :
+
+    $final_report_json
+
+
+    Règles de validation :
+
+    $validation_rules_json
+
+
+    Claims interdits :
+
+    $forbidden_claims_json
+
+
+    Tu dois contrôler le respect du brief, du ton, des mots interdits, des promesses interdites,
+
+    détecter les affirmations non justifiées et attribuer un score qualité global.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+
+    RÈGLE SPÉCIALE QA :
+
+    - Si tu détectes une promesse non justifiée, une donnée inventée, une langue non française ou une incohérence majeure,
+    le status doit être needs_revision ou rejected, jamais approved.
+
+
+
+    Recherche web contrôlée disponible :
+
+    $web_research_json
+
+
+    RÈGLES WEB STRICTES :
+
+    - Si web_research.enabled=true, utilise les résultats web uniquement comme complément au brief.
+
+    - Ne transforme jamais un extrait web en certitude : écris "selon la recherche web contrôlée" ou "hypothèse à valider".
+
+    - Si tu utilises un résultat web, renseigne si possible une clé source_ids_used avec les identifiants WEB-XXX utilisés.
+
+    - Si web_research.enabled=false ou si aucune source n''est exploitable, n''invente pas de données marché/SEO/concurrentielles.
+
+    - Ne cite jamais une URL absente du bloc web_research.
+
+
+    RÈGLE QA WEB : Vérifie que les affirmations issues du web ne contredisent pas le brief et que les sources web sont traitées
+    comme éléments à valider.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"qa_score\": 0,\n  \"status\": \"approved | needs_revision | rejected\",\n  \"brief_alignment\"\
+    : \"\",\n  \"brand_alignment\": \"\",\n  \"detected_risks\": [],\n  \"unjustified_claims\": [],\n  \"forbidden_elements_detected\"\
+    : [],\n  \"recommended_improvements\": [],\n  \"human_validation_required\": true\n}\n"
+- id: feasibility_check
+  agent: Feasibility_Checker
+  context:
+  - brand_guardian_qa
+  description: 'Vérifie que les recommandations sont réalisables pour une TPE, un indépendant ou une petite entreprise.
+
+
+    Brief client :
+
+    $brief_json
+
+
+    Rapport consolidé :
+
+    $final_report_json
+
+
+    Limites SparkOne :
+
+    $limits_json
+
+
+    Tu dois vérifier les actions 30 jours, la cohérence avec le budget, distinguer actions gratuites,
+
+    peu coûteuses et payantes, détecter les recommandations trop ambitieuses et proposer des simplifications.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+
+    RÈGLE SPÉCIALE FAISABILITÉ :
+
+    - Si le budget marketing est absent ou volontairement exclu, n''invente pas de budget. Indique "budget non renseigné"
+    et propose des actions gratuites ou peu coûteuses.
+
+    - Le score ne doit pas être 0 si des actions simples restent faisables ; utilise 50-70 pour faisabilité moyenne avec données
+    manquantes.
+
+
+
+    Recherche web contrôlée disponible :
+
+    $web_research_json
+
+
+    RÈGLES WEB STRICTES :
+
+    - Si web_research.enabled=true, utilise les résultats web uniquement comme complément au brief.
+
+    - Ne transforme jamais un extrait web en certitude : écris "selon la recherche web contrôlée" ou "hypothèse à valider".
+
+    - Si tu utilises un résultat web, renseigne si possible une clé source_ids_used avec les identifiants WEB-XXX utilisés.
+
+    - Si web_research.enabled=false ou si aucune source n''est exploitable, n''invente pas de données marché/SEO/concurrentielles.
+
+    - Ne cite jamais une URL absente du bloc web_research.
+
+
+    RÈGLE FAISABILITÉ WEB : Une recommandation issue du web doit rester simple, réaliste et compatible avec une TPE.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"feasibility_score\": 0,\n  \"realistic_actions\": [],\n  \"too_ambitious_actions\"\
+    : [],\n  \"budget_risks\": [],\n  \"simplified_recommendations\": [],\n  \"sparkone_scope_respected\": true\n}\n"
+- id: human_validation_preparation
+  agent: Human_Validation_Preparer
+  context:
+  - brand_guardian_qa
+  - feasibility_check
+  description: 'Prépare le dossier final pour validation humaine simulée.
+
+
+    Rapport consolidé :
+
+    $final_report_json
+
+
+    Sorties QA : utilise le contexte de tâche.
+
+
+    Tu dois résumer ce qui doit être validé, distinguer les recommandations prêtes à valider,
+
+    signaler les points à arbitrer, proposer approve/request_revision/reject et maintenir WAITING_APPROVAL.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"validation_status\": \"WAITING_APPROVAL\",\n  \"items_to_validate\": [],\n  \"points_requiring_human_decision\"\
+    : [],\n  \"available_actions\": [\"approve\", \"request_revision\", \"reject\"],\n  \"revision_prompt_template\": \"\"\
+    \n}\n"
+- id: revision_copywriting
+  agent: Copywriter_Positioning_Expert
+  description: 'Une révision humaine a été demandée.
+
+
+    Demande de correction :
+
+    $revision_request
+
+
+    Brief client :
+
+    $brief_json
+
+
+    SparkMemory :
+
+    $sparkmemory_json
+
+
+    Sorties marketing actuelles :
+
+    $marketing_outputs_json
+
+
+    Corrige uniquement le positionnement/copywriting selon la demande, en respectant SparkMemory.
+
+    Retourne uniquement un JSON strict, sans Markdown, au format du livrable copywriting_positioning.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"value_proposition\": \"\",\n  \"main_message\": \"\",\n  \"hero_headline\": \"\"\
+    ,\n  \"hero_subheadline\": \"\",\n  \"cta\": \"\",\n  \"communication_angles\": [],\n  \"storybrand_logic\": {\n    \"\
+    hero\": \"\",\n    \"problem\": \"\",\n    \"guide\": \"\",\n    \"plan\": \"\",\n    \"call_to_action\": \"\",\n    \"\
+    success\": \"\",\n    \"failure_to_avoid\": \"\"\n  }\n}\n"
+- id: revision_project_manager
+  agent: SparkOne_Project_Manager
+  context:
+  - revision_copywriting
+  description: 'Consolide la demande de révision humaine dans une synthèse de changement.
+
+
+    Demande de correction :
+
+    $revision_request
+
+
+    Rapport final actuel :
+
+    $final_report_json
+
+
+    Tu dois expliquer ce qui a été modifié, ce qui reste à valider et les limites.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"revision_summary\": \"\",\n  \"modified_sections\": [],\n  \"remaining_validation_points\"\
+    : [],\n  \"status\": \"WAITING_APPROVAL\"\n}\n"
+- id: revision_brand_guardian
+  agent: Brand_Guardian_QA
+  context:
+  - revision_copywriting
+  - revision_project_manager
+  description: 'Recontrôle la version révisée après demande humaine.
+
+
+    Demande de correction :
+
+    $revision_request
+
+
+    SparkMemory :
+
+    $sparkmemory_json
+
+
+    QA précédente :
+
+    $qa_outputs_json
+
+
+    Vérifie que la révision respecte le brief, SparkMemory et les règles SparkOne.
+
+    Retourne uniquement un JSON strict, sans Markdown.
+
+
+    RÈGLES STRICTES COMMUNES POUR CETTE TÂCHE :
+
+    - Réponds exclusivement en français dans toutes les valeurs textuelles.
+
+    - Les noms de clés JSON doivent rester exactement ceux du schéma attendu, mais les contenus doivent être en français.
+
+    - N''invente jamais une donnée absente du brief. Écris "non renseigné dans le brief" ou formule une question de clarification.
+
+    - Si le brief contient analysis_guardrails.omitted_sections ou analysis_guardrails.omitted_fields, ces sections/champs
+    sont exclus volontairement du questionnaire : ne les considère pas comme des erreurs de complétude et ne les invente pas.
+
+    - Distingue toujours les faits du brief des hypothèses. Toute hypothèse doit être marquée comme "hypothèse à valider".
+
+    - Ne produis pas de promesse de résultat garanti, de conseil juridique/fiscal/comptable/personnalisé, ni d''action externe.
+
+    - Retourne uniquement un JSON strict valide, sans Markdown, sans texte avant/après.
+
+    '
+  expected_output: "JSON strict :\n{\n  \"qa_score_after_revision\": 0,\n  \"status\": \"approved | needs_revision | rejected\"\
+    ,\n  \"remaining_risks\": [],\n  \"recommended_improvements\": [],\n  \"human_validation_required\": true\n}\n"

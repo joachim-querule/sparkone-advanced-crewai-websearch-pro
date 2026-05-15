@@ -1,0 +1,39 @@
+{
+  "brand_name": "Maison Verde",
+  "brand_values": [
+    "simplicité",
+    "élégance",
+    "nature maîtrisée",
+    "service client"
+  ],
+  "tone_of_voice": "Premium accessible, naturel, rassurant, pédagogique",
+  "mandatory_keywords": [
+    "clé en main",
+    "végétal",
+    "entretien",
+    "ambiance",
+    "bien-être"
+  ],
+  "forbidden_keywords": [
+    "jungle garantie",
+    "résultat miracle",
+    "croissance garantie"
+  ],
+  "allowed_claims": [
+    "accompagnement sur mesure",
+    "installation et entretien simplifiés",
+    "amélioration de l'ambiance visuelle"
+  ],
+  "forbidden_claims": [
+    "garantie de chiffre d'affaires",
+    "garantie de productivité",
+    "bénéfices médicaux prouvés sans source"
+  ],
+  "target_customer_summary": "TPE, bureaux, commerces premium et lieux accueillant du public.",
+  "business_constraints": [
+    "budget marketing limité",
+    "besoin de recommandations 30 jours",
+    "validation humaine obligatoire"
+  ],
+  "memory_confidence_score": 82
+}

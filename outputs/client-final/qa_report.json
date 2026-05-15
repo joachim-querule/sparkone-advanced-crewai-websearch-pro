@@ -1,0 +1,107 @@
+{
+  "feasibility_check": {
+    "feasibility_score": 60,
+    "realistic_actions": [
+      "Poser les questions de clarification listées dans le brief (slogan, date exacte de lancement, validation du product‑market fit, objectif de chiffre d’affaires à moyen terme, délai du break‑even, forme juridique, répartition du capital, couleurs et typographies, budget marketing prévu).",
+      "Mettre à jour le site avec le mot‑clé obligatoire « échec rémunéré » dans le titre, la méta‑description et le contenu de la page d’accueil (action gratuite, on‑site SEO).",
+      "Créer une page FAQ « Comment ça marche ? » incluant le processus de paiement, la remise de la prime et les garanties de sécurité (contenu rédactionnel, aucun coût).",
+      "Installer ou vérifier la configuration de Google Analytics pour suivre les conversions (déjà présent, simple activation).",
+      "Ajouter un formulaire d’inscription à une newsletter (ex. Mailchimp gratuit) afin de commencer à constituer une base de contacts.",
+      "Rédiger et publier 2 à 3 articles de blog courts (ex. guide « Gagner de l’argent en jouant aux échecs », interview d’un premier gagnant) en intégrant les mots‑clés prioritaires (action gratuite).",
+      "Lancer une campagne de prospection par email auprès de clubs d’échecs français (envoi manuel, coût négligeable) pour proposer des partenariats ou des parties sponsorisées.",
+      "Optimiser la vitesse du site (compression d’images, mise en cache) à l’aide d’outils gratuits en ligne.",
+      "Utiliser les réseaux sociaux existants (Facebook, Instagram) pour publier les contenus prévus dans le plan social (images statiques, stories, reels) sans budget publicitaire.",
+      "Suivre quotidiennement les indicateurs de conversion (visites, inscriptions, parties payées) dans Google Analytics et ajuster les messages en fonction des résultats."
+    ],
+    "too_ambitious_actions": [
+      "Lancer des campagnes publicitaires payantes (Google Ads, Facebook Ads) sans budget marketing défini.",
+      "Développer ou intégrer un CRM complet (ex. HubSpot, Salesforce) alors qu’aucune base de contacts n’existe.",
+      "Créer une identité visuelle (logo, charte graphique, typographies) avec un designer externe sans budget alloué.",
+      "Organiser des prize‑pools de plusieurs milliers d’euros pour attirer les joueurs avant d’avoir validé la rentabilité.",
+      "Mettre en place un programme d’affiliation ou de parrainage avec rémunération avant d’avoir des marges suffisantes.",
+      "Déployer une stratégie SEO off‑site (link‑building massif, guest‑posting) nécessitant du temps et des ressources financières.",
+      "Réaliser des études de marché approfondies ou des audits concurrentiels détaillés au-delà du cadre SparkOne."
+    ],
+    "budget_risks": [
+      "Budget marketing déclaré comme 0 € (budget non renseigné) → risque d’incapacité à acquérir les 2 400 parties payantes nécessaires pour atteindre 60 k€ de CA.",
+      "Marge brute très faible (2 € sur 25 €) → les coûts d’hébergement, de paiement et de prize‑pool pourraient absorber la totalité du profit.",
+      "Absence de fonds prévus pour financer les primes versées aux gagnants, ce qui pourrait compromettre le point mort.",
+      "Coûts éventuels de conformité juridique (réglementation sur les jeux d’argent) non estimés.",
+      "Investissement nécessaire pour créer une identité visuelle et du matériel marketing non budgété."
+    ],
+    "simplified_recommendations": [
+      "Valider d’abord le product‑market fit avec une petite campagne pilote (ex. 50‑100 parties payantes) avant de scaler.",
+      "Concentrer les efforts sur le SEO on‑site et le contenu organique (FAQ, articles, pages produit) qui ne nécessitent pas de budget publicitaire.",
+      "Collecter les emails des visiteurs via un formulaire gratuit et commencer un simple nurturing (newsletter mensuelle).",
+      "Établir des partenariats low‑cost avec des clubs d’échecs et des influenceurs (échanges de visibilité, invitations à tester la plateforme).",
+      "Définir clairement le modèle de coûts (hébergement, frais de paiement, prize‑pool) pour vérifier que la marge de 2 € est suffisante.",
+      "Élaborer un plan de conformité juridique basique (consultation ponctuelle) afin d’éviter la requalification en jeu de pari.",
+      "Prioriser la création d’une identité visuelle minimale (choix de couleurs et typographies simples) en interne ou avec des outils gratuits.",
+      "Fixer un petit budget mensuel (ex. 300‑500 €) dédié à des actions de promotion gratuites (boost de publications, outils SEO gratuits)."
+    ],
+    "sparkone_scope_respected": true
+  },
+  "human_validation_preparation": {
+    "validation_status": "APPROVED",
+    "items_to_validate": [
+      "Quel est le slogan de votre marque ?",
+      "Quelle est la date exacte de lancement du site (jj/mm/aaaa) ?",
+      "Pouvez‑vous confirmer si l’adéquation produit‑marché a été validée ? (Oui/Non)",
+      "Quel est le chiffre d’affaires cible à moyen terme (3‑5 ans) ?",
+      "Pouvez‑vous préciser le délai prévu pour atteindre le point mort (break‑even) ?",
+      "Quel est le but du futur financement (si vous prévoyez une levée) ?",
+      "Quelle forme juridique avez‑vous choisi pour l’entreprise ?",
+      "Pouvez‑vous préciser la répartition du capital entre les fondateurs ?",
+      "Quelles sont les couleurs prévues pour votre identité visuelle ?",
+      "Quelles typographies envisagez‑vous d’utiliser ?",
+      "Avez‑vous des contenus existants (articles, vidéos, etc.) ou des concurrents à analyser ?",
+      "Quels sont vos budgets marketing mensuels et annuels prévus ?"
+    ],
+    "points_requiring_human_decision": [
+      "Arbitrer la contradiction concernant la validation du product‑market fit (déclaré \"market_validated\" mais indiqué comme non validé).",
+      "Arbitrer la contradiction sur l’objectif de chiffre d’affaires à moyen terme (0 indiqué vs 200 000 € attendu).",
+      "Valider la viabilité du modèle économique avec une marge brute de 2 € sur un prix de 25 € avant d’approuver le plan d’acquisition.",
+      "Confirmer que l’activité respecte la législation française et ne sera pas requalifiée comme jeu de pari (absence de mots interdits, conformité des primes)."
+    ],
+    "available_actions": [
+      "approve",
+      "request_revision",
+      "reject"
+    ],
+    "revision_prompt_template": "Veuillez fournir les informations manquantes ou confirmer les points en contradiction afin de finaliser le dossier :\n- Slogan de la marque\n- Date exacte de lancement du site (jj/mm/aaaa)\n- Confirmation de la validation du product‑market fit (Oui/Non)\n- Objectif de chiffre d’affaires à moyen terme (3‑5 ans)\n- Délai prévu pour atteindre le point mort (break‑even)\n- But et montant éventuel d’un futur financement\n- Forme juridique de l’entreprise\n- Répartition du capital entre les fondateurs\n- Couleurs et typographies prévues pour l’identité visuelle\n- Existence de contenus existants ou d’analyses concurrentielles\n- Budgets marketing mensuels et annuels prévus\n- Confirmation que l’activité est conforme à la réglementation française et ne constitue pas un jeu de pari.",
+    "human_validation_required": true,
+    "human_decision": "approve",
+    "validated_at": "2026-05-13T23:59:33.860677+00:00"
+  },
+  "brand_guardian_qa": {
+    "qa_score": 85,
+    "status": "approved",
+    "brief_alignment": "Le livrable respecte les informations fournies dans le brief client. Aucun élément n'a été inventé ; les sections incomplètes du brief sont clairement identifiées et les contradictions (validation du product‑market fit, objectif de chiffre d’affaires à moyen terme) sont signalées. Les exigences du brief (site web, cible géographique, objectif de conversion directe, prix moyen, marge) sont correctement reprises.",
+    "brand_alignment": "Le contenu est en accord avec la SparkMemory : le ton professionnel de jeux en ligne est maintenu, le mot‑clé obligatoire \"échec rémunéré\" est intégré dans les propositions, le mot interdit \"paris sportif\" n'apparaît pas, et seules les affirmations autorisées (service de parties d'échecs avec prime, prix moyen 25 €, marge 2 €, site disponible) sont utilisées. Aucun des claims interdits n'est présent.",
+    "detected_risks": [
+      "Marge brute très faible (2 € sur 25 €) pouvant compromettre la rentabilité.",
+      "Absence de budget marketing déclaré alors que l'acquisition de 2 400 parties payantes nécessite des actions.",
+      "Produit‑marché non confirmé (contradiction entre le brief et les réponses du questionnaire).",
+      "Risque de requalification du service comme jeu de pari, notamment à cause du terme \"prime\" et de la réglementation française.",
+      "Objectif de chiffre d’affaires à moyen terme incohérent (200 k€ indiqué dans le questionnaire mais 0 dans le brief).",
+      "Manque de structure juridique et de répartition du capital, pouvant freiner les partenariats ou levées de fonds.",
+      "Aucune base de contacts ni CRM, limitant la fidélisation et le nurturing des joueurs."
+    ],
+    "unjustified_claims": [],
+    "forbidden_elements_detected": [],
+    "recommended_improvements": [
+      "Clarifier le slogan de la marque (actuellement non renseigné).",
+      "Fournir la date exacte de lancement du site (jj/mm/aaaa).",
+      "Confirmer si l’adéquation produit‑marché a bien été validée (oui/non).",
+      "Préciser le chiffre d’affaires cible à moyen terme (200 k€ ou autre).",
+      "Définir le délai prévu pour atteindre le point mort (break‑even).",
+      "Indiquer le but éventuel d’un futur financement et le montant recherché.",
+      "Spécifier la forme juridique de l’entreprise et la répartition du capital entre les fondateurs.",
+      "Déterminer les couleurs et typographies prévues pour l’identité visuelle.",
+      "Identifier les contenus existants (articles, vidéos) ou les concurrents à analyser pour enrichir la stratégie.",
+      "Établir un budget marketing mensuel et annuel réaliste, même modeste, pour soutenir les actions d’acquisition.",
+      "Mettre en place un plan de conformité juridique afin d’éviter toute requalification en jeu de pari."
+    ],
+    "human_validation_required": true
+  }
+}

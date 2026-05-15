@@ -1,0 +1,33 @@
+{
+  "validation_status": "APPROVED",
+  "items_to_validate": [
+    "Date exacte de lancement de l’activité (jour/mois/année)",
+    "Niveau précis de validation du product‑market fit (pourcentage de clients récurrents, taux de satisfaction, etc.)",
+    "Retours clients détaillés (avis, notes, points d’amélioration)",
+    "Taux de conversion actuel du site e‑commerce",
+    "Trafic mensuel moyen du site (visiteurs uniques)",
+    "Panier moyen réel (valeur moyenne des commandes)",
+    "Budget marketing disponible (mensuel et annuel) – le brief indique 0 €, ce qui est incohérent avec les objectifs",
+    "Besoin et éventuelle mise en place d’un CRM ou d’une plateforme d’automatisation pour la base de 600 contacts",
+    "Éléments d’identité visuelle (logo, palette de couleurs, typographies) à fournir ou valider",
+    "Statut juridique et exigences légales de l’entreprise (ex. mentions légales, conformité des allégations)",
+    "Correction de la mention interdite « cire d'abeille » dans les contenus (remplacer ou supprimer)",
+    "Clarification de la contradiction sur le champ product_market_fit_validated (false vs validation partielle mentionnée dans le brief)"
+  ],
+  "points_requiring_human_decision": [
+    "Valider ou reformuler la phrase contenant le mot interdit « cire d'abeille »",
+    "Déterminer le budget marketing réel à allouer aux actions SEO, conversion et communication",
+    "Confirmer le statut exact du product‑market fit (validation partielle ou non)",
+    "Approuver le plan de suppression du terme interdit et les modifications associées sur le site",
+    "Accepter ou ajuster les hypothèses listées (budget, CRM, identité visuelle, métriques du site) avant de passer à l’exécution"
+  ],
+  "available_actions": [
+    "approve",
+    "request_revision",
+    "reject"
+  ],
+  "revision_prompt_template": "Veuillez fournir les informations manquantes ou clarifications suivantes :\n- Date exacte de lancement (jj/mm/aaaa)\n- Niveau de validation du product‑market fit (ex. % de clients récurrents, résultats d’enquêtes)\n- Retours clients détaillés (ex. avis, notes, suggestions)\n- Taux de conversion actuel du site et trafic mensuel\n- Valeur moyenne du panier\n- Budget marketing disponible (mensuel/annuel) ou justification du budget à 0 €\n- Besoin d’un CRM ou d’une solution d’automatisation\n- Identité visuelle (logo, couleurs, typographies)\n- Statut juridique et mentions légales requises\n- Confirmation de la suppression du terme interdit « cire d'abeille » et reformulation souhaitée\nMerci de répondre à chaque point afin que nous puissions finaliser le livrable.",
+  "human_validation_required": true,
+  "human_decision": "approve",
+  "validated_at": "2026-05-12T07:33:46.638601+00:00"
+}

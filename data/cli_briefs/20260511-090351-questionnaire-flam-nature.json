@@ -1,0 +1,344 @@
+{
+  "brand_identity": {
+    "brand_name": "> flam’ nature",
+    "website": "https://flamnature.fr",
+    "slogan": "le végétal comme signature",
+    "main_activity": "nous créons et commercialisons des bougies a partir de cire végétale , principalement de colza , ainsi que des bougies parfumées , des bougies d'art , des bougies décoratives , de bougies aux huilles essentielles et des accessoires autour de l'univers de la bougies",
+    "company_age": "depuis 2010 , de manière artisanales autour de la création de bougies naturelles"
+  },
+  "project_status": {
+    "is_launched": true,
+    "launch_date": "produit viable sur le marché",
+    "milestones": [
+      "activitée existante"
+    ]
+  },
+  "development_stage": {
+    "stage": "market_validated",
+    "product_market_fit_validated": false,
+    "customer_feedback": [
+      "oui",
+      "ils sont satisfaits"
+    ]
+  },
+  "legal_status": {
+    "legal_form": "",
+    "number_of_founders": 0,
+    "capital_distribution": ""
+  },
+  "marketing_business_goals": {
+    "three_month_goals": [
+      "clarifier l'offre sur le site e commerce",
+      "améliorer la conversion du site",
+      "mettre en place une stratégie seo"
+    ],
+    "main_product_or_service": "fabrication artisanales , univers sensoriel , parfum de qualité , cadeau facile a offrir , prix accessible , potentiel seo , potentiel de réachat",
+    "targeting": {
+      "geographic": "france",
+      "demographic": "particulier sensible aux produits naturels , femmes de 35-55 ans",
+      "sector": "france",
+      "niche": "bougies naturelles en cire végétales , parfumées aux essences de grasse , aux huiles essentielles"
+    },
+    "priority_objective": "direct_conversion"
+  },
+  "offers_value_proposition": {
+    "offer_type": "product",
+    "offer_lifecycle_stage": "growth",
+    "differentiating_value_proposition": "produit écologique",
+    "average_price": 15,
+    "average_margin": "10"
+  },
+  "financial_goals": {
+    "one_year_revenue_target": 100000,
+    "three_to_five_year_revenue_target": 0,
+    "break_even_estimated": false,
+    "break_even_deadline": "",
+    "monthly_marketing_budget": 0,
+    "annual_marketing_budget": 0,
+    "fundraising_planned": false,
+    "fundraising_amount": 0,
+    "fundraising_purpose": "",
+    "starting_funds": {
+      "personal_contribution": 0,
+      "initial_capital": 0,
+      "loans": 0,
+      "grants": 0
+    }
+  },
+  "targets_personas": {
+    "ideal_customer_profiles": [
+      "femmes 35-55 ans",
+      "ciblée résidants en France",
+      "intéressé par la décoration  a bût d'offrir",
+      "budget moyen 20 a 60 euros par commande"
+    ],
+    "problems_solved": [
+      "désodorisant",
+      "odeur d'ambiance"
+    ],
+    "buying_motivations": [
+      "envie d'acheter écologique",
+      "bio",
+      "naturelles"
+    ],
+    "distinct_targets": [
+      "femmes de 35-55 ans",
+      "francais",
+      "consommateurs de produits bio"
+    ]
+  },
+  "tone_style_branding": {
+    "communication_tone": "bienveillant",
+    "visual_identity_available": false,
+    "colors": [],
+    "typographies": [],
+    "logo_available": false,
+    "mandatory_keywords": [
+      "bougies parfumées",
+      "bougies aux parfums de grasse"
+    ],
+    "forbidden_keywords": [
+      "cire d'abeille"
+    ]
+  },
+  "online_presence_tools": {
+    "channels_used": [
+      "facebook"
+    ],
+    "email_database_available": true,
+    "crm_used": "non",
+    "number_of_contacts": 600,
+    "marketing_analytics_tools": [
+      "google analytics"
+    ]
+  },
+  "resources_content_inspirations": {
+    "existing_content": [],
+    "documents_to_analyze": [],
+    "competitors_or_inspirations": [],
+    "previous_marketing_results": "",
+    "lessons_learned": "",
+    "absolute_restrictions": []
+  },
+  "analysis_guardrails": {
+    "do_not_infer_omitted_fields": true,
+    "omitted_sections": [
+      "legal_status",
+      "resources_content_inspirations"
+    ],
+    "omitted_fields": [
+      "legal_status.legal_form",
+      "legal_status.number_of_founders",
+      "legal_status.capital_distribution",
+      "financial_goals.three_to_five_year_revenue_target",
+      "financial_goals.break_even_estimated",
+      "financial_goals.break_even_deadline",
+      "financial_goals.monthly_marketing_budget",
+      "financial_goals.annual_marketing_budget",
+      "financial_goals.fundraising_planned",
+      "financial_goals.fundraising_amount",
+      "financial_goals.fundraising_purpose",
+      "financial_goals.starting_funds.personal_contribution",
+      "financial_goals.starting_funds.initial_capital",
+      "financial_goals.starting_funds.loans",
+      "financial_goals.starting_funds.grants",
+      "tone_style_branding.visual_identity_available",
+      "tone_style_branding.colors",
+      "tone_style_branding.typographies",
+      "tone_style_branding.logo_available",
+      "resources_content_inspirations.existing_content",
+      "resources_content_inspirations.documents_to_analyze",
+      "resources_content_inspirations.competitors_or_inspirations",
+      "resources_content_inspirations.previous_marketing_results",
+      "resources_content_inspirations.lessons_learned",
+      "resources_content_inspirations.absolute_restrictions"
+    ],
+    "instruction": "Les champs exclus du questionnaire simplifié ne doivent pas être inventés. Si une information est utile mais absente, la signaler comme non renseignée ou comme question de clarification."
+  },
+  "questionnaire_metadata": {
+    "source": "Brief Client Initial Complet - GleamGen",
+    "mode": "questionnaire_cli_simplified",
+    "question_count": 37,
+    "qa_log": [
+      {
+        "question": "Quel est le nom complet de votre marque ?",
+        "answer": "> flam’ nature"
+      },
+      {
+        "question": "Quel est votre site web actuel (si disponible) ?",
+        "answer": "https://flamnature.fr"
+      },
+      {
+        "question": "Avez-vous un slogan ? Si oui, lequel ?",
+        "answer": "le végétal comme signature"
+      },
+      {
+        "question": "Quelle est votre activité principale (produits/services proposés) ?",
+        "answer": "nous créons et commercialisons des bougies a partir de cire végétale , principalement de colza , ainsi que des bougies parfumées , des bougies d'art , des bougies décoratives , de bougies aux huilles essentielles et des accessoires autour de l'univers de la bougies"
+      },
+      {
+        "question": "Depuis combien de temps votre entreprise existe-t-elle ?",
+        "answer": "depuis 2010 , de manière artisanales autour de la création de bougies naturelles"
+      },
+      {
+        "question": "Votre entreprise est-elle encore au stade de projet ou déjà en activité ?",
+        "answer": "déja en activitée"
+      },
+      {
+        "question": "Si elle est active, depuis quelle date et quelles grandes étapes avez-vous franchies ?",
+        "answer": "produit viable sur le marché"
+      },
+      {
+        "question": "Listez les grandes étapes franchies, si applicable.",
+        "answer": "activitée existante"
+      },
+      {
+        "question": "Si c'est un projet en cours de création, quelle est la date envisagée pour le lancement ?",
+        "answer": "actuel"
+      },
+      {
+        "question": "À quel stade de développement êtes-vous actuellement ? (idée/concept, MVP, produit viable sur le marché, scale-up)",
+        "answer": "produit viable sur le marché"
+      },
+      {
+        "question": "Avez-vous validé l’adéquation produit-marché ?",
+        "answer": "oui en partie , des clients achètent nos bougies en revanche je souahite faire mieux connaitre mon entreprise sur les profiles clients les plus rentables , identifier les produits les plus attractifs  , comprendre les freins a l'achat en ligne , analyser les paniers moyens , mesurer les performances seo , obtenir d'avantage de clients exploitables"
+      },
+      {
+        "question": "Disposez-vous déjà de retours utilisateurs ou clients ? Si oui, lesquels ?",
+        "answer": "oui , ils sont satisfaits"
+      },
+      {
+        "question": "Quels sont vos objectifs prioritaires à atteindre dans les 3 prochains mois ?",
+        "answer": "clarifier l'offre sur le site e commerce , améliorer la conversion du site , mettre en place une stratégie seo"
+      },
+      {
+        "question": "Quel est votre produit ou service phare à promouvoir principalement ?",
+        "answer": "fabrication artisanales , univers sensoriel , parfum de qualité , cadeau facile a offrir , prix accessible , potentiel seo , potentiel de réachat"
+      },
+      {
+        "question": "Quel ciblage géographique souhaitez-vous atteindre ?",
+        "answer": "france"
+      },
+      {
+        "question": "Quel ciblage démographique souhaitez-vous atteindre ?",
+        "answer": "particulier sensible aux produits naturels , femmes de 35-55 ans"
+      },
+      {
+        "question": "Quel secteur souhaitez-vous cibler ?",
+        "answer": "france"
+      },
+      {
+        "question": "Quelle niche spécifique souhaitez-vous atteindre ?",
+        "answer": "bougies naturelles en cire végétales , parfumées aux essences de grasse , aux huiles essentielles"
+      },
+      {
+        "question": "Souhaitez-vous privilégier la génération de leads, la conversion directe, la notoriété, l'engagement ou autre chose ?",
+        "answer": "plus de vente"
+      },
+      {
+        "question": "Quel type d'offres proposez-vous principalement (produits, services, hybrides) ?",
+        "answer": "produits"
+      },
+      {
+        "question": "À quelle phase de vie sont vos offres principales (lancement, croissance, maturité) ?",
+        "answer": "croissance"
+      },
+      {
+        "question": "Quelle est votre proposition de valeur différenciante sur le marché ?",
+        "answer": "produit écologique"
+      },
+      {
+        "question": "Quel est le prix moyen de votre offre principale ?",
+        "answer": "15"
+      },
+      {
+        "question": "Quelles sont vos marges bénéficiaires moyennes ?",
+        "answer": "10"
+      },
+      {
+        "question": "Quel chiffre d'affaires visez-vous à court terme (1 an) ?",
+        "answer": "100000"
+      },
+      {
+        "question": "Qui sont vos profils clients idéaux ? (âge, métier, localisation, revenus, intérêts, etc.)",
+        "answer": "femmes 35-55 ans , ciblée résidants en France , intéressé par la décoration  a bût d'offrir ,budget moyen 20 a 60 euros par commande"
+      },
+      {
+        "question": "Quels problèmes spécifiques votre produit/service résout-il pour vos clients ?",
+        "answer": "désodorisant , odeur d'ambiance"
+      },
+      {
+        "question": "Quelles sont les motivations principales de vos clients pour acheter chez vous ?",
+        "answer": "envie d'acheter écologique , bio , naturelles"
+      },
+      {
+        "question": "Identifiez-vous plusieurs cibles distinctes ? Si oui, lesquelles ?",
+        "answer": "femmes de 35-55 ans , francais , consommateurs de produits bio"
+      },
+      {
+        "question": "Quel ton souhaitez-vous utiliser pour vos communications ?",
+        "answer": "bienveillant"
+      },
+      {
+        "question": "Quels sont les mots-clés que vous souhaitez absolument intégrer dans vos contenus ?",
+        "answer": "bougies parfumées , bougies aux parfums de grasse"
+      },
+      {
+        "question": "Y a-t-il des mots-clés ou expressions à éviter impérativement ?",
+        "answer": "cire d'abeille"
+      },
+      {
+        "question": "Quels canaux utilisez-vous actuellement ?",
+        "answer": "facebook"
+      },
+      {
+        "question": "Disposez-vous d'une base email existante ?",
+        "answer": "oui"
+      },
+      {
+        "question": "Disposez-vous d'un CRM existant ? Si oui, lequel ?",
+        "answer": "non"
+      },
+      {
+        "question": "Combien de contacts environ contient votre base email ou CRM ?",
+        "answer": "600"
+      },
+      {
+        "question": "Quels outils marketing et analytics utilisez-vous actuellement ?",
+        "answer": "google analytics"
+      }
+    ],
+    "omitted_sections": [
+      "legal_status",
+      "resources_content_inspirations"
+    ],
+    "omitted_fields": [
+      "legal_status.legal_form",
+      "legal_status.number_of_founders",
+      "legal_status.capital_distribution",
+      "financial_goals.three_to_five_year_revenue_target",
+      "financial_goals.break_even_estimated",
+      "financial_goals.break_even_deadline",
+      "financial_goals.monthly_marketing_budget",
+      "financial_goals.annual_marketing_budget",
+      "financial_goals.fundraising_planned",
+      "financial_goals.fundraising_amount",
+      "financial_goals.fundraising_purpose",
+      "financial_goals.starting_funds.personal_contribution",
+      "financial_goals.starting_funds.initial_capital",
+      "financial_goals.starting_funds.loans",
+      "financial_goals.starting_funds.grants",
+      "tone_style_branding.visual_identity_available",
+      "tone_style_branding.colors",
+      "tone_style_branding.typographies",
+      "tone_style_branding.logo_available",
+      "resources_content_inspirations.existing_content",
+      "resources_content_inspirations.documents_to_analyze",
+      "resources_content_inspirations.competitors_or_inspirations",
+      "resources_content_inspirations.previous_marketing_results",
+      "resources_content_inspirations.lessons_learned",
+      "resources_content_inspirations.absolute_restrictions"
+    ]
+  }
+}

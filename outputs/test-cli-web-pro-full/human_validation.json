@@ -1,0 +1,36 @@
+{
+  "validation_status": "APPROVED",
+  "items_to_validate": [
+    "Statut juridique exact de l’entreprise (forme juridique, nombre de fondateurs, répartition du capital)",
+    "Budget marketing mensuel prévu (en euros)",
+    "Budget marketing annuel prévu (en euros)",
+    "Marge brute moyenne par bougie (confirmation du coût de production détaillé)",
+    "Objectif de chiffre d’affaires à moyen terme (3‑5 ans) – 200 000 € – confirmation",
+    "Date estimée du point mort (break‑even)",
+    "Confirmation du product‑market fit (partiellement validé ?) – données NPS, taux de ré‑achat, raisons d’abandon du panier",
+    "Objectif prioritaire exact (conversion directe, génération de leads, augmentation des ventes, etc.)",
+    "Intention de levée de fonds (montant et usage) ou confirmation d’absence de financement externe",
+    "Identité visuelle complète (logo, palette de couleurs, typographies)",
+    "Liste définitive des mots‑clés SEO cibles et objectifs de trafic (volumes, positions)",
+    "Plan de mise en place d’un CRM (outil choisi, processus)",
+    "Consentement et conformité de la base email de 600 contacts (RGPD)",
+    "Canaux d’acquisition additionnels prévus (Instagram, Pinterest, newsletters)",
+    "Confirmation de la marge moyenne de 10 € comme hypothèse à valider"
+  ],
+  "points_requiring_human_decision": [
+    "Valider ou ajuster l’objectif prioritaire déclaré « direct_conversion » versus la réponse du client « plus de vente »",
+    "Accepter le lancement de la stratégie avec les hypothèses actuelles ou demander une révision du plan en attendant les données manquantes",
+    "Décider si le plan d’actions gratuites (optimisation on‑page, newsletters, posts Facebook) peut être mis en œuvre immédiatement ou s’il faut attendre la confirmation du budget marketing",
+    "Approuver la proposition de contenu social et SEO telle quelle ou demander des ajustements après validation des mots‑clés et de l’identité visuelle",
+    "Valider la marge brute de 10 € comme base de calcul du business model ou demander une révision après réception du détail des coûts"
+  ],
+  "available_actions": [
+    "approve",
+    "request_revision",
+    "reject"
+  ],
+  "revision_prompt_template": "Veuillez fournir les informations manquantes ou confirmer les hypothèses suivantes :\n1. Statut juridique (forme, fondateurs, répartition du capital)\n2. Budget marketing mensuel et annuel prévu\n3. Détail des coûts de production justifiant une marge brute de 10 €\n4. Objectif de chiffre d’affaires à moyen terme (200 k €) et plan associé\n5. Date estimée du point mort (break‑even)\n6. Confirmation du product‑market fit (données NPS, taux de ré‑achat, raisons d’abandon du panier)\n7. Objectif prioritaire exact (conversion directe, génération de leads, etc.)\n8. Intentions de levée de fonds (montant et usage) ou confirmation d’absence\n9. Identité visuelle (logo, palette de couleurs, typographies)\n10. Liste définitive des mots‑clés SEO et objectifs de trafic\n11. Plan de mise en place d’un CRM et conformité RGPD de la base email\n12. Canaux d’acquisition additionnels prévus\nMerci de répondre à chaque point afin que nous puissions finaliser le dossier et lancer la stratégie.",
+  "human_validation_required": true,
+  "human_decision": "approve",
+  "validated_at": "2026-05-13T23:12:42.805713+00:00"
+}

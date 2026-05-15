@@ -1,0 +1,2 @@
+{"timestamp": "2026-05-11T07:03:58.987789+00:00", "event_type": "brief_loaded", "payload": {"brief_path": "C:\\Users\\joach\\Bureau\\stage\\sparkone-advanced-crewai-websearch-pro\\data\\cli_briefs\\20260511-090351-questionnaire-flam-nature.json", "brand_name": "> flam’ nature"}}
+{"timestamp": "2026-05-11T07:18:56.070792+00:00", "event_type": "sparkmemory_updated", "payload": {"brand_name": "> flam’ nature", "memory_confidence_score": 0}}

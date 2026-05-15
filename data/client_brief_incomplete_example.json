@@ -1,0 +1,146 @@
+{
+  "brand_identity": {
+    "brand_name": "Maison Verde",
+    "website": "",
+    "slogan": "",
+    "main_activity": "Aménagement végétal et entretien de plantes pour bureaux, commerces et particuliers premium en zone urbaine",
+    "company_age": "18 mois"
+  },
+  "project_status": {
+    "is_launched": true,
+    "launch_date": "2024-10-15",
+    "milestones": [
+      "Premiers clients B2B locaux",
+      "Catalogue d'offres créé",
+      "Compte Instagram actif",
+      "Site vitrine lancé"
+    ]
+  },
+  "development_stage": {
+    "stage": "market_validated",
+    "product_market_fit_validated": false,
+    "customer_feedback": [
+      "Les clients apprécient le service clé en main",
+      "Le prix est parfois jugé peu lisible",
+      "Les demandes viennent surtout par recommandation"
+    ]
+  },
+  "legal_status": {
+    "legal_form": "SASU",
+    "number_of_founders": 1,
+    "capital_distribution": "Fondateur unique à 100%"
+  },
+  "marketing_business_goals": {
+    "three_month_goals": [],
+    "main_product_or_service": "Abonnement mensuel d'aménagement et entretien végétal pour bureaux et commerces",
+    "targeting": {
+      "geographic": "Besançon, Dijon, Lausanne et zones frontalières",
+      "demographic": "Dirigeants de TPE, professions libérales, office managers, commerçants indépendants",
+      "sector": "Bureaux, cabinets médicaux, hôtels indépendants, commerces premium",
+      "niche": "Espaces professionnels qui veulent améliorer l'accueil client sans gérer l'entretien des plantes"
+    },
+    "priority_objective": "lead_generation"
+  },
+  "offers_value_proposition": {
+    "offer_type": "service",
+    "offer_lifecycle_stage": "growth",
+    "differentiating_value_proposition": "Une solution végétale clé en main avec diagnostic, installation, entretien et remplacement des plantes si nécessaire.",
+    "average_price": 0,
+    "average_margin": "Marge brute estimée entre 45% et 55% selon les contrats"
+  },
+  "financial_goals": {
+    "one_year_revenue_target": 85000,
+    "three_to_five_year_revenue_target": 280000,
+    "break_even_estimated": true,
+    "break_even_deadline": "2026-12-31",
+    "monthly_marketing_budget": 0,
+    "annual_marketing_budget": 7800,
+    "fundraising_planned": false,
+    "fundraising_amount": 0,
+    "fundraising_purpose": "",
+    "starting_funds": {
+      "personal_contribution": 12000,
+      "initial_capital": 5000,
+      "loans": 10000,
+      "grants": 0
+    }
+  },
+  "targets_personas": {
+    "ideal_customer_profiles": [],
+    "problems_solved": [
+      "Manque de temps pour gérer les plantes",
+      "Espaces froids ou peu accueillants",
+      "Difficulté à choisir des plantes adaptées à la lumière et à l'entretien"
+    ],
+    "buying_motivations": [
+      "Améliorer l'expérience client",
+      "Valoriser l'image de marque",
+      "Créer un environnement de travail plus agréable"
+    ],
+    "distinct_targets": [
+      "B2B bureaux",
+      "Commerces premium",
+      "Particuliers premium occasionnels"
+    ]
+  },
+  "tone_style_branding": {
+    "communication_tone": "Premium accessible, naturel, rassurant, pédagogique",
+    "visual_identity_available": true,
+    "colors": [
+      "vert sauge",
+      "beige",
+      "blanc cassé"
+    ],
+    "typographies": [
+      "Serif élégante pour les titres",
+      "Sans-serif simple pour le texte"
+    ],
+    "logo_available": true,
+    "mandatory_keywords": [
+      "clé en main",
+      "végétal",
+      "entretien",
+      "ambiance",
+      "bien-être"
+    ],
+    "forbidden_keywords": []
+  },
+  "online_presence_tools": {
+    "channels_used": [
+      "Site vitrine",
+      "Instagram",
+      "LinkedIn",
+      "Google Business Profile"
+    ],
+    "email_database_available": true,
+    "crm_used": "Notion simple",
+    "number_of_contacts": 230,
+    "marketing_analytics_tools": [
+      "Google Analytics",
+      "Google Search Console"
+    ]
+  },
+  "resources_content_inspirations": {
+    "existing_content": [
+      "Photos avant/après",
+      "Témoignages clients",
+      "Posts Instagram sur entretien des plantes"
+    ],
+    "documents_to_analyze": [
+      "Catalogue PDF offres 2026",
+      "Ancien devis type"
+    ],
+    "competitors_or_inspirations": [
+      "Bergamotte",
+      "services de végétalisation locale",
+      "studios de design biophilique"
+    ],
+    "previous_marketing_results": "",
+    "lessons_learned": "Les clients comprennent mieux l'offre quand elle est présentée en forfait mensuel clair.",
+    "absolute_restrictions": [
+      "Ne pas promettre de gains de productivité",
+      "Ne pas parler de diagnostic médical",
+      "Ne pas utiliser de ton trop écologique militant"
+    ]
+  }
+}

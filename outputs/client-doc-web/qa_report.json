@@ -1,0 +1,99 @@
+{
+  "human_validation_preparation": {
+    "validation_status": "APPROVED",
+    "items_to_validate": [
+      "Nom officiel de la marque (ex. Flam’ Nature)",
+      "Type d’offre (product vs service)",
+      "Objectif prioritaire (ex. augmenter le CA, améliorer la conversion, développer la notoriété, SEO)",
+      "Âge de l’entreprise (année de création)",
+      "Forme juridique de l’entreprise",
+      "Nombre de fondateurs et répartition du capital",
+      "Proposition de valeur différenciante (ex. parfum de Grasse, fabrication locale)",
+      "Marge moyenne attendue sur les bougies",
+      "Objectifs financiers à 1 an et à 3‑5 ans (CA, EBITDA, etc.)",
+      "Date prévue du point mort (break‑even)",
+      "Budget marketing mensuel et annuel",
+      "Ciblage détaillé (géographique, démographique, sectoriel, niche)",
+      "Personas détaillés (profil, problèmes, motivations)",
+      "Charte graphique (couleurs, typographies, logo)",
+      "Canaux en ligne actuellement utilisés (site, réseaux sociaux, marketplace)",
+      "CRM utilisé le cas échéant",
+      "Outils d’analyse marketing (Google Analytics, Search Console, etc.)",
+      "Nombre de contacts dans la base de données"
+    ],
+    "points_requiring_human_decision": [
+      "Confirmer et corriger la contradiction sur le champ brand_identity.brand_name (actuellement \"Nom du fichier\")",
+      "Reclasser l’offre en tant que produit plutôt que service",
+      "Définir clairement l’objectif prioritaire parmi les options proposées",
+      "Valider les hypothèses de travail actuellement listées comme \"hypothèse à valider\"",
+      "Approuver ou refuser les recommandations simplifiées proposées en l’absence de données complètes"
+    ],
+    "available_actions": [
+      "approve",
+      "request_revision",
+      "reject"
+    ],
+    "revision_prompt_template": "Veuillez compléter les informations manquantes du brief :\\n- Nom officiel de la marque : ______\\n- Type d’offre (product/service) : ______\\n- Objectif prioritaire (ex. augmenter le CA, améliorer la conversion, notoriété, SEO) : ______\\n- Année de création de l’entreprise : ______\\n- Forme juridique : ______\\n- Nombre de fondateurs et répartition du capital : ______\\n- Proposition de valeur différenciante : ______\\n- Marge moyenne attendue sur les bougies : ______\\n- Objectifs financiers à 1 an et à 3‑5 ans (CA, etc.) : ______\\n- Date prévue du point mort (break‑even) : ______\\n- Budget marketing mensuel et annuel : ______\\n- Ciblage détaillé (géographique, démographique, sectoriel, niche) : ______\\n- Description détaillée des personas : ______\\n- Charte graphique (couleurs, typographies, logo) : ______\\n- Canaux en ligne actuellement utilisés : ______\\n- CRM utilisé (le cas échéant) : ______\\n- Outils d’analyse marketing (Google Analytics, Search Console, etc.) : ______\\n- Nombre de contacts dans la base de données : ______\\nMerci de fournir ces éléments afin de pouvoir finaliser la stratégie marketing.",
+    "human_validation_required": true,
+    "human_decision": "approve",
+    "validated_at": "2026-05-13T15:54:49.398953+00:00"
+  },
+  "feasibility_check": {
+    "feasibility_score": 60,
+    "realistic_actions": [
+      "Compléter le brief client en levant les contradictions majeures (nom de la marque, type d’offre, objectif prioritaire).",
+      "Valider les cibles, l’offre, le budget et les contraintes avec le client (hypothèse à valider).",
+      "Relancer SparkOne Advanced avec un brief enrichi dès que les informations manquantes sont obtenues.",
+      "Préparer la validation humaine du dossier corrigé (mise en forme, vérification de conformité).",
+      "Configurer Google Search Console (outil gratuit) pour commencer à collecter des données SEO de base.",
+      "Installer Google Analytics (gratuit) sur le site e‑commerce pour suivre le trafic et les conversions.",
+      "Réaliser un audit rapide du site avec des outils gratuits (PageSpeed Insights, Mobile‑Friendly Test) afin d’identifier les points d’amélioration technique.",
+      "Élaborer une liste de mots‑clés prioritaires à partir du brief (ex. bougies naturelles, cire de colza, bougies parfumées) et les tester dans la Search Console.",
+      "Créer un calendrier éditorial simple sur deux semaines avec des idées de posts (ex. présentation du processus de fabrication, mise en avant des parfums de Grasse, témoignages clients).",
+      "Mettre en place un formulaire d’inscription à la newsletter sur le site (outil gratuit comme Mailchimp free) pour commencer à constituer une base de contacts."
+    ],
+    "too_ambitious_actions": [],
+    "budget_risks": [
+      "Budget marketing non renseigné dans le brief : impossible de planifier des actions payantes (publicité, outils premium).",
+      "Risque de sous‑estimer les coûts nécessaires à la mise en place d’un CRM ou d’outils d’analyse avancés sans budget défini."
+    ],
+    "simplified_recommendations": [
+      "Se concentrer d’abord sur les actions gratuites ou à très faible coût (audit technique gratuit, Google Search Console, Google Analytics, création de contenu organique).",
+      "Reporter toute action nécessitant un investissement financier (publicité payante, outils SEO premium, création de visuels graphiques) jusqu’à obtention d’un budget clair.",
+      "Utiliser des modèles de posts et de newsletters disponibles gratuitement en ligne pour gagner du temps.",
+      "Prioriser la clarification du brief avant de lancer des campagnes ou des développements coûteux."
+    ],
+    "sparkone_scope_respected": true
+  },
+  "brand_guardian_qa": {
+    "qa_score": 45,
+    "status": "needs_revision",
+    "brief_alignment": "Le livrable reflète partiellement le brief client. Les informations essentielles (nom officiel de la marque, âge de l’entreprise, forme juridique, nombre de fondateurs, répartition du capital, objectifs financiers, budget marketing, détails des personas, charte graphique, canaux en ligne, CRM, outils d’analyse) sont absentes ou indiquées comme \"non renseigné dans le brief\". Le champ \"brand_identity.brand_name\" utilise la valeur \"Nom du fichier\" alors que le document indique clairement \"Flam’ Nature\", créant une contradiction. Le type d’offre est indiqué comme \"service\" alors que l’activité principale est la vente de bougies (produit). L’objectif prioritaire est indiqué comme \"other\" alors que les objectifs du client sont explicitement listés (clarifier l’offre, améliorer la conversion, SEO).",
+    "brand_alignment": "Le ton proposé (bienveillant, naturel, rassurant) correspond au ton indiqué dans le brief et respecté dans le livrable. Les contraintes de marque sont respectées : aucune utilisation du terme interdit \"cire d’abeille\" et aucune promesse de résultat garanti n’est formulée. Les claims autorisés (cire de colza, parfums de Grasse, prix moyen 15 €, panier moyen 20‑60 €) sont correctement mentionnés.",
+    "detected_risks": [
+      "Contradiction sur le nom officiel de la marque (\"Nom du fichier\" vs \"Flam’ Nature\").",
+      "Type d’offre mal catégorisé (service au lieu de produit).",
+      "Objectif prioritaire vague (\"other\") alors que le client a des objectifs précis.",
+      "Absence de données juridiques, financières et marketing essentielles pour élaborer une stratégie fiable.",
+      "Manque d’informations sur le ciblage détaillé, les personas, le budget, les canaux et les outils d’analyse, ce qui limite la pertinence des recommandations.",
+      "Score de confiance SparkMemory faible (0,4) dû à l’insuffisance d’informations."
+    ],
+    "unjustified_claims": [],
+    "forbidden_elements_detected": [],
+    "recommended_improvements": [
+      "Confirmer le nom officiel de la marque (probablement \"Flam’ Nature\").",
+      "Corriger le champ \"brand_identity.brand_name\" avec le nom officiel.",
+      "Modifier \"offers_value_proposition.offer_type\" en \"product\" pour refléter la vente de bougies.",
+      "Préciser l’objectif prioritaire parmi : augmenter le chiffre d’affaires, améliorer le taux de conversion, développer la notoriété, SEO, etc.",
+      "Fournir les informations manquantes : âge de l’entreprise, forme juridique, nombre de fondateurs, répartition du capital, objectifs financiers (CA à 1 an, 3‑5 ans), marge moyenne, budget marketing mensuel et annuel, date prévue du point mort.",
+      "Décrire le ciblage géographique, démographique, sectoriel et de niche de façon détaillée.",
+      "Présenter les personas idéaux (profils, problèmes résolus, motivations d’achat).",
+      "Indiquer les éléments de la charte graphique (couleurs, typographies, logo).",
+      "Lister les canaux en ligne actuellement utilisés (site, réseaux sociaux, marketplaces) ainsi que le CRM et les outils d’analyse marketing.",
+      "Valider ou compléter les mots-clés obligatoires et interdits selon la SparkMemory.",
+      "Supprimer ou reformuler toute mention ambiguë qui pourrait être interprétée comme une promesse de résultat garanti.",
+      "Après réception de ces informations, ré‑évaluer le brief et produire une stratégie marketing détaillée."
+    ],
+    "human_validation_required": true
+  }
+}

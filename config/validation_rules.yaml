@@ -1,0 +1,25 @@
+quality_thresholds:
+  approved_min_score: 80
+  needs_revision_min_score: 55
+  rejected_below_score: 55
+
+mandatory_checks:
+  - "Respect du brief client"
+  - "Respect de la SparkMemory"
+  - "Absence de mots interdits"
+  - "Absence de promesses interdites"
+  - "Absence de garanties de performance"
+  - "Faisabilité en 30 jours"
+  - "Cohérence avec le budget marketing"
+  - "Statut WAITING_APPROVAL avant validation humaine"
+
+forbidden_words_behavior:
+  if_detected: "needs_revision"
+  require_human_review: true
+
+human_validation:
+  default_status: "WAITING_APPROVAL"
+  available_actions:
+    - "approve"
+    - "request_revision"
+    - "reject"

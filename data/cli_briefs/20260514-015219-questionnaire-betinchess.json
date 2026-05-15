@@ -1,0 +1,272 @@
+{
+  "brand_identity": {
+    "brand_name": "betinchess",
+    "website": "https://betonchess.online",
+    "slogan": "",
+    "main_activity": "vente de partie d'échecs rémunérées par prime à la victoire lors de la partie",
+    "company_age": "9 mois"
+  },
+  "project_status": {
+    "is_launched": true,
+    "launch_date": "lancement du site",
+    "milestones": [
+      "création et lancement du site"
+    ]
+  },
+  "development_stage": {
+    "stage": "market_validated",
+    "product_market_fit_validated": false,
+    "customer_feedback": [
+      "oui",
+      "ils sont satisfaits"
+    ]
+  },
+  "legal_status": {
+    "legal_form": "",
+    "number_of_founders": 0,
+    "capital_distribution": ""
+  },
+  "marketing_business_goals": {
+    "three_month_goals": [
+      "organiser les parties payantes sur le site"
+    ],
+    "main_product_or_service": "partie d'échecs avec primes au vainqueur",
+    "targeting": {
+      "geographic": "France",
+      "demographic": "joueur d'échecs francais",
+      "sector": "france",
+      "niche": "jeu d'échecs en ligne"
+    },
+    "priority_objective": "direct_conversion"
+  },
+  "offers_value_proposition": {
+    "offer_type": "service",
+    "offer_lifecycle_stage": "launch",
+    "differentiating_value_proposition": "rémunération du vainqueur de la partie proposée",
+    "average_price": 25,
+    "average_margin": "2 euros"
+  },
+  "financial_goals": {
+    "one_year_revenue_target": 60000,
+    "three_to_five_year_revenue_target": 0,
+    "break_even_estimated": false,
+    "break_even_deadline": "",
+    "monthly_marketing_budget": 0,
+    "annual_marketing_budget": 0,
+    "fundraising_planned": false,
+    "fundraising_amount": 0,
+    "fundraising_purpose": "",
+    "starting_funds": {
+      "personal_contribution": 0,
+      "initial_capital": 0,
+      "loans": 0,
+      "grants": 0
+    }
+  },
+  "targets_personas": {
+    "ideal_customer_profiles": [
+      "joueurs d'échecs en ligne"
+    ],
+    "problems_solved": [
+      "rémunération de la partie d'échecs"
+    ],
+    "buying_motivations": [
+      "prime à la victoire lors de la partie"
+    ],
+    "distinct_targets": [
+      "joueurs d'échecs",
+      "amateur de jeux en ligne"
+    ]
+  },
+  "tone_style_branding": {
+    "communication_tone": "professionnel de jeux en ligne",
+    "visual_identity_available": false,
+    "colors": [],
+    "typographies": [],
+    "logo_available": false,
+    "mandatory_keywords": [
+      "échec rémunéré"
+    ],
+    "forbidden_keywords": [
+      "paris sportif"
+    ]
+  },
+  "online_presence_tools": {
+    "channels_used": [
+      "site web"
+    ],
+    "email_database_available": false,
+    "crm_used": "non",
+    "number_of_contacts": 0,
+    "marketing_analytics_tools": [
+      "google analytics"
+    ]
+  },
+  "resources_content_inspirations": {
+    "existing_content": [],
+    "documents_to_analyze": [],
+    "competitors_or_inspirations": [],
+    "previous_marketing_results": "",
+    "lessons_learned": "",
+    "absolute_restrictions": []
+  },
+  "questionnaire_metadata": {
+    "source": "Brief Client Initial Complet - GleamGen",
+    "mode": "questionnaire_cli",
+    "question_count": 38,
+    "qa_log": [
+      {
+        "question": "Quel est le nom complet de votre marque ?",
+        "answer": "betinchess"
+      },
+      {
+        "question": "Quel est votre site web actuel (si disponible) ?",
+        "answer": "https://betonchess.online"
+      },
+      {
+        "question": "Avez-vous un slogan ? Si oui, lequel ?",
+        "answer": ""
+      },
+      {
+        "question": "Quelle est votre activité principale (produits/services proposés) ?",
+        "answer": "vente de partie d'échecs rémunérées par prime à la victoire lors de la partie"
+      },
+      {
+        "question": "Depuis combien de temps votre entreprise existe-t-elle ?",
+        "answer": "9 mois"
+      },
+      {
+        "question": "Votre entreprise est-elle encore au stade de projet ou déjà en activité ?",
+        "answer": "déja en activitée"
+      },
+      {
+        "question": "Si elle est active, depuis quelle date et quelles grandes étapes avez-vous franchies ?",
+        "answer": "lancement du site"
+      },
+      {
+        "question": "Listez les grandes étapes franchies, si applicable.",
+        "answer": "création et lancement du site"
+      },
+      {
+        "question": "Si c'est un projet en cours de création, quelle est la date envisagée pour le lancement ?",
+        "answer": "actuelle"
+      },
+      {
+        "question": "À quel stade de développement êtes-vous actuellement ? (idée/concept, MVP, produit viable sur le marché, scale-up)",
+        "answer": "produit viable sur le marché"
+      },
+      {
+        "question": "Avez-vous validé l’adéquation produit-marché ?",
+        "answer": "oui , le site ne propose pas encore de parties avec argent réel mais les premiers retours sur les parties gratuites sont satisfaisants"
+      },
+      {
+        "question": "Disposez-vous déjà de retours utilisateurs ou clients ? Si oui, lesquels ?",
+        "answer": "oui , ils sont satisfaits"
+      },
+      {
+        "question": "Quels sont vos objectifs prioritaires à atteindre dans les 3 prochains mois ?",
+        "answer": "organiser les parties payantes sur le site"
+      },
+      {
+        "question": "Quel est votre produit ou service phare à promouvoir principalement ?",
+        "answer": "partie d'échecs avec primes au vainqueur"
+      },
+      {
+        "question": "Quel ciblage géographique souhaitez-vous atteindre ?",
+        "answer": "France"
+      },
+      {
+        "question": "Quel ciblage démographique souhaitez-vous atteindre ?",
+        "answer": "joueur d'échecs francais"
+      },
+      {
+        "question": "Quel secteur souhaitez-vous cibler ?",
+        "answer": "france"
+      },
+      {
+        "question": "Quelle niche spécifique souhaitez-vous atteindre ?",
+        "answer": "jeu d'échecs en ligne"
+      },
+      {
+        "question": "Souhaitez-vous privilégier la génération de leads, la conversion directe, la notoriété, l'engagement ou autre chose ?",
+        "answer": "plus de passage et de vente de parties en ligne"
+      },
+      {
+        "question": "Quel type d'offres proposez-vous principalement (produits, services, hybrides) ?",
+        "answer": "services"
+      },
+      {
+        "question": "À quelle phase de vie sont vos offres principales (lancement, croissance, maturité) ?",
+        "answer": "lancement"
+      },
+      {
+        "question": "Quelle est votre proposition de valeur différenciante sur le marché ?",
+        "answer": "rémunération du vainqueur de la partie proposée"
+      },
+      {
+        "question": "Quel est le prix moyen de votre offre principale ?",
+        "answer": "25 euros"
+      },
+      {
+        "question": "Quelles sont vos marges bénéficiaires moyennes ?",
+        "answer": "2 euros"
+      },
+      {
+        "question": "Quel chiffre d'affaires visez-vous à court terme (1 an) ?",
+        "answer": "60000"
+      },
+      {
+        "question": "Quel chiffre d'affaires visez-vous à moyen terme (3-5 ans) ?",
+        "answer": "200000"
+      },
+      {
+        "question": "Qui sont vos profils clients idéaux ? (âge, métier, localisation, revenus, intérêts, etc.)",
+        "answer": "joueurs d'échecs en ligne"
+      },
+      {
+        "question": "Quels problèmes spécifiques votre produit/service résout-il pour vos clients ?",
+        "answer": "rémunération de la partie d'échecs"
+      },
+      {
+        "question": "Quelles sont les motivations principales de vos clients pour acheter chez vous ?",
+        "answer": "prime à la victoire lors de la partie"
+      },
+      {
+        "question": "Identifiez-vous plusieurs cibles distinctes ? Si oui, lesquelles ?",
+        "answer": "joueurs d'échecs , amateur de jeux en ligne"
+      },
+      {
+        "question": "Quel ton souhaitez-vous utiliser pour vos communications ?",
+        "answer": "professionnel de jeux en ligne"
+      },
+      {
+        "question": "Quels sont les mots-clés que vous souhaitez absolument intégrer dans vos contenus ?",
+        "answer": "échec rémunéré"
+      },
+      {
+        "question": "Y a-t-il des mots-clés ou expressions à éviter impérativement ?",
+        "answer": "paris sportif"
+      },
+      {
+        "question": "Quels canaux utilisez-vous actuellement ?",
+        "answer": "site web"
+      },
+      {
+        "question": "Disposez-vous d'une base email existante ?",
+        "answer": "non"
+      },
+      {
+        "question": "Disposez-vous d'un CRM existant ? Si oui, lequel ?",
+        "answer": "non"
+      },
+      {
+        "question": "Combien de contacts environ contient votre base email ou CRM ?",
+        "answer": "aucun"
+      },
+      {
+        "question": "Quels outils marketing et analytics utilisez-vous actuellement ?",
+        "answer": "google analytics"
+      }
+    ]
+  }
+}

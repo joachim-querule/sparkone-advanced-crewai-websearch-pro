@@ -1,0 +1,45 @@
+{
+  "brand_name": "Floraison",
+  "brand_values": [
+    {
+      "value": "Naturel"
+    },
+    {
+      "value": "Rassurant"
+    }
+  ],
+  "tone_of_voice": "Premium accessible, naturel, rassurant, concret",
+  "mandatory_keywords": [
+    "Bougies parfumées",
+    "Bougies aux parfums de grasse"
+  ],
+  "forbidden_keywords": [
+    "Cire d'abeille"
+  ],
+  "allowed_claims": [
+    {
+      "claim": "Augmenter la visibilité de l'entreprise sur les réseaux sociaux"
+    },
+    {
+      "claim": "Améliorer la notoriété de l'entreprise auprès des clients"
+    }
+  ],
+  "forbidden_claims": [
+    {
+      "claim": "Résultats garantis"
+    },
+    {
+      "claim": "Chiffre d'affaires garanti"
+    }
+  ],
+  "target_customer_summary": "Femmes âgées de 35 à 55 ans, résidant en France et intéressées par la décoration et le bien-être",
+  "business_constraints": [
+    {
+      "constraint": "Budget limité"
+    },
+    {
+      "constraint": "Concurrence forte sur le marché des bougies parfumées"
+    }
+  ],
+  "memory_confidence_score": 0
+}

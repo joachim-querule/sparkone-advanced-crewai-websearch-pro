@@ -1,0 +1,54 @@
+{
+  "brand_name": "flam nature",
+  "brand_values": [
+    "hypothèse à valider: écologie",
+    "hypothèse à valider: artisanat",
+    "hypothèse à valider: bienveillance",
+    "hypothèse à valider: naturel"
+  ],
+  "tone_of_voice": "bienveillant, naturel, rassurant, concret, premium accessible",
+  "mandatory_keywords": [
+    "bougies parfumées",
+    "bougies aux parfums de grasse"
+  ],
+  "forbidden_keywords": [
+    "cire d'abeille"
+  ],
+  "allowed_claims": [
+    "fabriqué à partir de cire végétale (colza)",
+    "produit 100 % végétal",
+    "artisanat français",
+    "sans ingrédients d'origine animale",
+    "parfums issus d'essences de grasse",
+    "produit écologique",
+    "convient comme cadeau décoratif"
+  ],
+  "forbidden_claims": [
+    "résultats garantis",
+    "première position Google garantie",
+    "chiffre d'affaires garanti",
+    "ROI garanti",
+    "publication automatique sans validation",
+    "bénéfice médical garanti",
+    "croissance garantie",
+    "prédire précisément le chiffre d'affaires",
+    "remplacer un expert-comptable",
+    "remplacer un avocat",
+    "garantir des leads",
+    "lancer des campagnes Ads avancées"
+  ],
+  "target_customer_summary": "Femmes de 35 à 55 ans, résidentes en France, consommatrices de bougies artisanales, sensibles à la décoration et à l'aspect cadeau, recherchant des produits écologiques, bio et naturels, avec un budget moyen de 20 à 60 € par commande.",
+  "business_constraints": [
+    "budget marketing non renseigné (indiqué 0 € dans le brief)",
+    "absence de CRM",
+    "présence digitale limitée à Facebook",
+    "pas d’identité visuelle fournie (logo, couleurs, typographies)",
+    "mots‑clés obligatoires à intégrer dans les contenus",
+    "mots‑clés interdits à éviter",
+    "marge moyenne exprimée uniquement en texte, format non précisé",
+    "contradiction entre validation du product‑market‑fit et champ indiqué à false",
+    "stade de développement peu clair (market_validated)",
+    "date de lancement précise non fournie"
+  ],
+  "memory_confidence_score": 0.78
+}

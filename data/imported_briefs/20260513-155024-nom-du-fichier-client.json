@@ -1,0 +1,113 @@
+{
+  "brand_identity": {
+    "brand_name": "Nom du fichier",
+    "website": "https://flamnature.fr",
+    "slogan": "Le végétal comme signature",
+    "main_activity": "Fabrication et vente de bougies naturelles à base de cire végétale, principalement cire de colza",
+    "company_age": ""
+  },
+  "project_status": {
+    "is_launched": false,
+    "launch_date": "",
+    "milestones": []
+  },
+  "development_stage": {
+    "stage": "idea",
+    "product_market_fit_validated": false,
+    "customer_feedback": []
+  },
+  "legal_status": {
+    "legal_form": "",
+    "number_of_founders": 0,
+    "capital_distribution": ""
+  },
+  "marketing_business_goals": {
+    "three_month_goals": [],
+    "main_product_or_service": "",
+    "targeting": {
+      "geographic": "",
+      "demographic": "",
+      "sector": "",
+      "niche": ""
+    },
+    "priority_objective": "other"
+  },
+  "offers_value_proposition": {
+    "offer_type": "service",
+    "offer_lifecycle_stage": "launch",
+    "differentiating_value_proposition": "",
+    "average_price": 15,
+    "average_margin": ""
+  },
+  "financial_goals": {
+    "one_year_revenue_target": 0,
+    "three_to_five_year_revenue_target": 0,
+    "break_even_estimated": false,
+    "break_even_deadline": "",
+    "monthly_marketing_budget": 0,
+    "annual_marketing_budget": 0,
+    "fundraising_planned": false,
+    "fundraising_amount": 0,
+    "fundraising_purpose": "",
+    "starting_funds": {
+      "personal_contribution": 0,
+      "initial_capital": 0,
+      "loans": 0,
+      "grants": 0
+    }
+  },
+  "targets_personas": {
+    "ideal_customer_profiles": [],
+    "problems_solved": [],
+    "buying_motivations": [],
+    "distinct_targets": []
+  },
+  "tone_style_branding": {
+    "communication_tone": "",
+    "visual_identity_available": false,
+    "colors": [],
+    "typographies": [],
+    "logo_available": false,
+    "mandatory_keywords": [],
+    "forbidden_keywords": []
+  },
+  "online_presence_tools": {
+    "channels_used": [],
+    "email_database_available": false,
+    "crm_used": "",
+    "number_of_contacts": 0,
+    "marketing_analytics_tools": []
+  },
+  "resources_content_inspirations": {
+    "existing_content": [],
+    "documents_to_analyze": [
+      {
+        "type": "raw_cli_brief",
+        "source": "document:client.md",
+        "content_preview": "SOURCE DOCUMENTAIRE CLIENT\nNom du fichier : client.md\nType de fichier : md\nChemin source : C:\\Users\\joach\\Bureau\\stage\\sparkone-advanced-crewai-websearch-pro\\data\\briefs\\client.md\n\nCONSIGNES DE NORMALISATION\n- Extraire uniquement les informations présentes dans le document.\n- Ne pas inventer les informations absentes.\n- Si une information est absente, écrire \"non renseigné dans le document\".\n- Conserver les formulations importantes du client.\n- Distinguer les faits du document des hypothèses à valider.\n- Respecter les limites SparkOne : aucune publication automatique, aucune promesse de résultat garanti.\n\nCONTENU DU DOCUMENT\n\\# Brief client — Flam’ Nature\n\n\n\n\\## Identité\n\nNom de marque : Flam’ Nature\n\nSite web : https://flamnature.fr\n\nSlogan : Le végétal comme signature\n\n\n\n\\## Activité\n\nFabrication et vente de bougies naturelles à base de cire végétale, principalement cire de colza.\n\nLa marque vend des bougies parfumées, des bougies décoratives, des bougies d’art et des accessoires.\n\n\n\n\\## Objectifs\n\n\\- Clarifier l’offre sur le site e-commerce\n\n\\- Améliorer la conversion\n\n\\- Mettre en place une stratégie SEO\n\n\n\n\\## Cible\n\nFemmes de 35 à 55 ans, résidant en France, sensibles aux produits naturels, à la décoration et aux cadeaux.\n\n\n\n\\## Offre\n\nBougies parfumées naturelles aux parfums de Grasse.\n\nPrix moyen : 15 euros.\n\nPanier moyen : 20 à 60 euros.\n\n\n\n\\## Ton\n\nBienveillant, naturel, rassurant.\n\n\n\n\\## Contraintes\n\nNe pas utiliser l’expression “cire d’abeille”.\n\nNe pas promettre de résultat garanti."
+      }
+    ],
+    "competitors_or_inspirations": [],
+    "previous_marketing_results": "",
+    "lessons_learned": "Éléments du prompt libre non mappés automatiquement : SOURCE DOCUMENTAIRE CLIENT | Nom du fichier : client.md | Type de fichier : md | Chemin source : C:\\Users\\joach\\Bureau\\stage\\sparkone-advanced-crewai-websearch-pro\\data\\briefs\\client.md | CONSIGNES DE NORMALISATION | Extraire uniquement les informations présentes dans le document. | Ne pas inventer les informations absentes. | Si une information est absente, écrire \"non renseigné dans le document\". | Conserver les formulations importantes du client. | Distinguer les faits du document des hypothèses à valider. | Respecter les limites SparkOne : aucune publication automatique, aucune promesse de résultat garanti. | CONTENU DU DOCUMENT",
+    "absolute_restrictions": []
+  },
+  "cli_input_metadata": {
+    "source": "document:client.md",
+    "parsed_fields": [
+      "Site web",
+      "Slogan",
+      "Prix moyen"
+    ],
+    "unmapped_line_count": 32,
+    "normalization_mode": "free_text_to_sparkone_schema"
+  },
+  "source_document_metadata": {
+    "source_path": "C:\\Users\\joach\\Bureau\\stage\\sparkone-advanced-crewai-websearch-pro\\data\\briefs\\client.md",
+    "source_name": "client.md",
+    "document_type": "md",
+    "import_mode": "document_text_normalized",
+    "imported_at": "2026-05-13T15:50:24.463987+00:00",
+    "char_count": 887
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "generic_forbidden_claims": [
+    "résultats garantis",
+    "première position Google garantie",
+    "chiffre d'affaires garanti",
+    "ROI garanti",
+    "publication automatique sans validation",
+    "bénéfice médical garanti",
+    "croissance garantie"
+  ],
+  "sparkone_forbidden_promises": [
+    "prédire précisément le chiffre d'affaires",
+    "remplacer un expert-comptable",
+    "remplacer un avocat",
+    "garantir des leads",
+    "lancer des campagnes Ads avancées"
+  ]
+}

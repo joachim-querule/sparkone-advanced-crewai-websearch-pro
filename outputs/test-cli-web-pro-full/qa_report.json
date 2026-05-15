@@ -1,0 +1,145 @@
+{
+  "brand_guardian_qa": {
+    "qa_score": 85,
+    "status": "approved",
+    "brief_alignment": "Le livrable respecte l’ensemble des informations fournies dans le brief client : nom de la marque, slogan, activité, cible, objectifs à 3 mois, proposition de valeur, prix moyen, marge, mots‑clés obligatoires et interdits, ton bienveillant, canal principal (Facebook) et base email. Aucun champ du brief n’a été inventé ; les zones manquantes sont clairement indiquées comme « non renseigné dans le brief » ou comme hypothèses à valider.",
+    "brand_alignment": "Le contenu reflète les valeurs de la marque (écologie, naturel, artisanat, bienveillance, qualité sensorielle, accessibilité) et le ton de voix bienveillant, naturel et rassurant décrit dans la SparkMemory. Les mots‑clés obligatoires « bougies parfumées » et « bougies aux parfums de Grasse » sont intégrés systématiquement, et le mot interdit « cire d'abeille » n’apparaît jamais. Les claims utilisés sont ceux autorisés (cire végétale de colza, produit écologique, fabrication artisanale française depuis 2010, etc.).",
+    "detected_risks": [
+      "Absence de statut juridique et de répartition du capital, ce qui complique les démarches contractuelles et fiscales.",
+      "Budget marketing mensuel et annuel non renseigné : risque de sous‑investissement pour atteindre les objectifs de conversion et de SEO.",
+      "Incohérence sur la validation du product‑market fit (product_market_fit_validated déclaré false alors que le client indique une validation partielle).",
+      "Marge brute de 10 € indiquée sans détail des coûts : besoin de confirmation pour éviter une surestimation.",
+      "Objectif de chiffre d’affaires à moyen terme (200 k €) indiqué dans le questionnaire mais absent du champ financier : nécessite clarification.",
+      "Identité visuelle non fournie (logo, couleurs, typographies) pouvant entraîner une incohérence de marque sur les supports.",
+      "Dépendance à un seul canal d’acquisition (Facebook) et absence de CRM pour gérer les 600 contacts : risque de perte d’opportunités de fidélisation.",
+      "Hypothèses nombreuses (product‑market fit, budget, point mort, etc.) qui doivent être validées avant la mise en œuvre."
+    ],
+    "unjustified_claims": [],
+    "forbidden_elements_detected": [],
+    "recommended_improvements": [
+      "Obtenir le statut juridique exact (forme juridique, nombre de fondateurs, répartition du capital).",
+      "Définir et communiquer le budget marketing mensuel et annuel réel.",
+      "Clarifier la validation du product‑market fit (ex. NPS, taux de ré‑achat, raisons d’abandon du panier).",
+      "Fournir le détail des coûts de production afin de justifier la marge brute de 10 €.",
+      "Confirmer l’objectif de chiffre d’affaires à moyen terme (200 k €) et le plan pour l’atteindre.",
+      "Créer ou fournir l’identité visuelle (logo, palette de couleurs, typographies) pour garantir la cohérence graphique.",
+      "Mettre en place un CRM léger (ex. HubSpot Free) ou un outil de gestion de contacts pour exploiter la base de 600 emails.",
+      "Enrichir la stratégie SEO avec une liste précise de mots‑clés cibles, pages prioritaires et objectifs de trafic.",
+      "Diversifier les canaux d’acquisition (Instagram, Pinterest, newsletters) pour réduire la dépendance à Facebook.",
+      "Valider toutes les hypothèses marquées « hypothèse à valider » avec le client avant de lancer les actions."
+    ],
+    "human_validation_required": true
+  },
+  "feasibility_check": {
+    "feasibility_score": 60,
+    "realistic_actions": [
+      {
+        "description": "Valider la proposition de valeur et le ton bienveillant avec le client (ex. tableau synthèse).",
+        "type": "gratuit",
+        "timeframe": "Jour 1‑2"
+      },
+      {
+        "description": "Mettre à jour les titres, meta‑descriptions et balises H1 des pages produits « bougies parfumées » et « bougies aux parfums de Grasse » en y intégrant les mots‑clés obligatoires.",
+        "type": "gratuit",
+        "timeframe": "Jour 3‑5"
+      },
+      {
+        "description": "Ajouter un texte d’introduction de 150‑200 caractères contenant les mots‑clés obligatoires sur chaque fiche produit.",
+        "type": "gratuit",
+        "timeframe": "Jour 5‑7"
+      },
+      {
+        "description": "Créer une page FAQ simple (questions fréquentes sur la cire de colza, l’absence de cire d’abeille, les parfums de Grasse) et y insérer les mots‑clés informatifs.",
+        "type": "gratuit",
+        "timeframe": "Jour 8‑10"
+      },
+      {
+        "description": "Configurer Google Search Console et vérifier la couverture d’indexation du site.",
+        "type": "gratuit",
+        "timeframe": "Jour 8‑9"
+      },
+      {
+        "description": "Envoyer une première newsletter à la base de 600 contacts avec un code promo « 10 % », en rappelant les avantages écologiques et les mots‑clés.",
+        "type": "gratuit",
+        "timeframe": "Jour 11‑12"
+      },
+      {
+        "description": "Planifier et publier 5‑7 posts Facebook suivant les trois piliers (Écologie, Art du parfum, Inspiration déco) en réutilisant les visuels existants ou des photos de produits.",
+        "type": "gratuit",
+        "timeframe": "Jour 13‑20"
+      },
+      {
+        "description": "Installer un CRM gratuit (ex. HubSpot Free) ou un tableau de suivi simple (Google Sheets) pour centraliser les 600 contacts et suivre les ouvertures / clics des newsletters.",
+        "type": "faible coût",
+        "timeframe": "Jour 15‑18"
+      },
+      {
+        "description": "Rédiger et publier deux articles de blog courts (≈ 800 mots) : 1) « Guide d’achat d’une bougie écologique », 2) « Les parfums de Grasse et leurs bienfaits », en intégrant les mots‑clés prioritaires.",
+        "type": "faible coût",
+        "timeframe": "Jour 21‑27"
+      },
+      {
+        "description": "Mesurer le taux de conversion du site (via Google Analytics) et identifier le point de friction le plus fréquent (ex. panier abandonné).",
+        "type": "gratuit",
+        "timeframe": "Jour 28‑30"
+      }
+    ],
+    "too_ambitious_actions": [
+      "Lancer une campagne de netlinking ou d’acquisition de backlinks payants dès le premier mois.",
+      "Déployer un audit SEO complet avec outils payants et recommandations techniques avancées.",
+      "Créer une identité visuelle complète (logo, palette de couleurs, typographies) avec un designer professionnel sans budget défini.",
+      "Mettre en place des publicités payantes Facebook/Instagram avec budget non renseigné.",
+      "Développer une nouvelle gamme de produits (ex. coffrets premium) avant d’avoir confirmé le product‑market fit.",
+      "Automatiser des séquences d’emailing avancées (drip‑campaigns) sans CRM installé ni budget dédié."
+    ],
+    "budget_risks": [
+      "Le budget marketing mensuel/annuel est indiqué comme « 0 » ; toute dépense non prévue risque de dépasser les capacités financières de la TPE.",
+      "L’utilisation d’outils payants (ex. logiciel SEO, création graphique professionnelle) n’est pas couverte par le brief et pourrait entraîner un surcoût.",
+      "Sans financement externe confirmé, les actions nécessitant un investissement (publicité, création de logo) sont à éviter ou à reporter."
+    ],
+    "simplified_recommendations": [
+      "Concentrer les efforts sur l’optimisation on‑page (titres, meta, texte d’intro, FAQ) – actions gratuites et immédiatement impactantes.",
+      "Utiliser les canaux déjà maîtrisés (Facebook, newsletter) pour générer du trafic et des ventes, sans ajouter de nouveaux canaux coûteux.",
+      "Mettre en place un CRM ou un tableau de suivi gratuit pour exploiter la base de 600 contacts et favoriser la fidélisation.",
+      "Limiter la production de contenu à deux articles de blog et à des posts Facebook réguliers pendant le mois, afin de rester réaliste avec les ressources disponibles.",
+      "Reporter toute action payante (publicité, design professionnel, audit SEO complet) à une phase ultérieure, après validation du budget marketing."
+    ],
+    "sparkone_scope_respected": true
+  },
+  "human_validation_preparation": {
+    "validation_status": "APPROVED",
+    "items_to_validate": [
+      "Statut juridique exact de l’entreprise (forme juridique, nombre de fondateurs, répartition du capital)",
+      "Budget marketing mensuel prévu (en euros)",
+      "Budget marketing annuel prévu (en euros)",
+      "Marge brute moyenne par bougie (confirmation du coût de production détaillé)",
+      "Objectif de chiffre d’affaires à moyen terme (3‑5 ans) – 200 000 € – confirmation",
+      "Date estimée du point mort (break‑even)",
+      "Confirmation du product‑market fit (partiellement validé ?) – données NPS, taux de ré‑achat, raisons d’abandon du panier",
+      "Objectif prioritaire exact (conversion directe, génération de leads, augmentation des ventes, etc.)",
+      "Intention de levée de fonds (montant et usage) ou confirmation d’absence de financement externe",
+      "Identité visuelle complète (logo, palette de couleurs, typographies)",
+      "Liste définitive des mots‑clés SEO cibles et objectifs de trafic (volumes, positions)",
+      "Plan de mise en place d’un CRM (outil choisi, processus)",
+      "Consentement et conformité de la base email de 600 contacts (RGPD)",
+      "Canaux d’acquisition additionnels prévus (Instagram, Pinterest, newsletters)",
+      "Confirmation de la marge moyenne de 10 € comme hypothèse à valider"
+    ],
+    "points_requiring_human_decision": [
+      "Valider ou ajuster l’objectif prioritaire déclaré « direct_conversion » versus la réponse du client « plus de vente »",
+      "Accepter le lancement de la stratégie avec les hypothèses actuelles ou demander une révision du plan en attendant les données manquantes",
+      "Décider si le plan d’actions gratuites (optimisation on‑page, newsletters, posts Facebook) peut être mis en œuvre immédiatement ou s’il faut attendre la confirmation du budget marketing",
+      "Approuver la proposition de contenu social et SEO telle quelle ou demander des ajustements après validation des mots‑clés et de l’identité visuelle",
+      "Valider la marge brute de 10 € comme base de calcul du business model ou demander une révision après réception du détail des coûts"
+    ],
+    "available_actions": [
+      "approve",
+      "request_revision",
+      "reject"
+    ],
+    "revision_prompt_template": "Veuillez fournir les informations manquantes ou confirmer les hypothèses suivantes :\n1. Statut juridique (forme, fondateurs, répartition du capital)\n2. Budget marketing mensuel et annuel prévu\n3. Détail des coûts de production justifiant une marge brute de 10 €\n4. Objectif de chiffre d’affaires à moyen terme (200 k €) et plan associé\n5. Date estimée du point mort (break‑even)\n6. Confirmation du product‑market fit (données NPS, taux de ré‑achat, raisons d’abandon du panier)\n7. Objectif prioritaire exact (conversion directe, génération de leads, etc.)\n8. Intentions de levée de fonds (montant et usage) ou confirmation d’absence\n9. Identité visuelle (logo, palette de couleurs, typographies)\n10. Liste définitive des mots‑clés SEO et objectifs de trafic\n11. Plan de mise en place d’un CRM et conformité RGPD de la base email\n12. Canaux d’acquisition additionnels prévus\nMerci de répondre à chaque point afin que nous puissions finaliser le dossier et lancer la stratégie.",
+    "human_validation_required": true,
+    "human_decision": "approve",
+    "validated_at": "2026-05-13T23:12:42.805713+00:00"
+  }
+}

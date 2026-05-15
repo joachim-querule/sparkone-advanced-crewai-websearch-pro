@@ -1,0 +1,64 @@
+brief_intelligence:
+  name: "Brief Intelligence Crew"
+  description: "Lecture, nettoyage, structuration et évaluation du brief client."
+  agents:
+    - Brief_Intake_Analyst
+    - Client_Context_Synthesizer
+    - SparkMemory_Builder
+  tasks:
+    - brief_intake_analysis
+    - client_context_synthesis
+    - sparkmemory_build
+  verbose: true
+
+marketing_strategy:
+  name: "Marketing Strategy Crew"
+  description: "Production de l'analyse marketing SparkOne : marché, SEO, positionnement, contenus sociaux."
+  agents:
+    - Market_Analyst
+    - SEO_Strategist
+    - Copywriter_Positioning_Expert
+    - Social_Content_Planner
+  tasks:
+    - market_analysis
+    - seo_strategy
+    - copywriting_positioning
+    - social_content_plan
+  verbose: true
+
+business_viability:
+  name: "Business Viability Crew"
+  description: "Lecture prudente du modèle économique et de la maturité de l'offre."
+  agents:
+    - Business_Model_Analyst
+    - Offer_Maturity_Analyst
+  tasks:
+    - business_model_analysis
+    - offer_maturity_analysis
+  verbose: true
+
+validation_quality:
+  name: "Validation & Quality Crew"
+  description: "Contrôle qualité, faisabilité et préparation de la validation humaine."
+  agents:
+    - Brand_Guardian_QA
+    - Feasibility_Checker
+    - Human_Validation_Preparer
+  tasks:
+    - brand_guardian_qa
+    - feasibility_check
+    - human_validation_preparation
+  verbose: true
+
+revision:
+  name: "Revision Mini Crew"
+  description: "Relance minimale en cas de demande de révision : copywriter, chef de projet, QA."
+  agents:
+    - Copywriter_Positioning_Expert
+    - SparkOne_Project_Manager
+    - Brand_Guardian_QA
+  tasks:
+    - revision_copywriting
+    - revision_project_manager
+    - revision_brand_guardian
+  verbose: true

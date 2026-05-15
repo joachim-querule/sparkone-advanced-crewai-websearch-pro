@@ -1,0 +1,41 @@
+{
+  "brand_name": "Flam’ Nature",
+  "brand_values": [
+    "non renseigné dans le brief"
+  ],
+  "tone_of_voice": "Bienveillant, naturel, rassurant",
+  "mandatory_keywords": [
+    "non renseigné dans le brief"
+  ],
+  "forbidden_keywords": [
+    "cire d’abeille",
+    "cire d'abeille"
+  ],
+  "allowed_claims": [
+    "Bougies fabriquées à base de cire végétale (cire de colza)",
+    "Parfums provenant de Grasse",
+    "Prix moyen des bougies : 15 €",
+    "Panier moyen estimé entre 20 € et 60 €"
+  ],
+  "forbidden_claims": [
+    "résultats garantis",
+    "première position Google garantie",
+    "chiffre d'affaires garanti",
+    "ROI garanti",
+    "publication automatique sans validation",
+    "bénéfice médical garanti",
+    "croissance garantie",
+    "prédire précisément le chiffre d'affaires",
+    "remplacer un expert-comptable",
+    "remplacer un avocat",
+    "garantir des leads",
+    "lancer des campagnes Ads avancées",
+    "promettre un résultat garanti"
+  ],
+  "target_customer_summary": "Femmes de 35 à 55 ans, résidant en France, sensibles aux produits naturels, à la décoration et aux cadeaux.",
+  "business_constraints": [
+    "Ne pas utiliser l’expression « cire d’abeille ».",
+    "Ne pas promettre de résultat garanti."
+  ],
+  "memory_confidence_score": 0.4
+}

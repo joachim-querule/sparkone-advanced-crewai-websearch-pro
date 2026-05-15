@@ -1,0 +1,56 @@
+{
+  "brand_name": "flam’ nature",
+  "brand_values": [
+    "écologie",
+    "naturel",
+    "artisanat",
+    "bienveillance",
+    "qualité sensorielle",
+    "accessibilité"
+  ],
+  "tone_of_voice": "bienveillant, naturel, rassurant, accessible, concret",
+  "mandatory_keywords": [
+    "bougies parfumées",
+    "bougies aux parfums de grasse"
+  ],
+  "forbidden_keywords": [
+    "cire d'abeille"
+  ],
+  "allowed_claims": [
+    "bougies fabriquées à partir de cire végétale de colza",
+    "produit écologique",
+    "fabrication artisanale française depuis 2010",
+    "parfums de qualité",
+    "cadeau facile à offrir",
+    "prix moyen 15 €",
+    "marge moyenne 10 €",
+    "sans cire d'abeille"
+  ],
+  "forbidden_claims": [
+    "résultats garantis",
+    "première position Google garantie",
+    "chiffre d'affaires garanti",
+    "ROI garanti",
+    "publication automatique sans validation",
+    "bénéfice médical garanti",
+    "croissance garantie",
+    "prédire précisément le chiffre d'affaires",
+    "remplacer un expert-comptable",
+    "remplacer un avocat",
+    "garantir des leads",
+    "lancer des campagnes Ads avancées"
+  ],
+  "target_customer_summary": "Femmes de 35 à 55 ans résidant en France, sensibles aux produits naturels et bio, intéressées par la décoration et les cadeaux, disposant d’un budget moyen de 20 à 60 € par commande. Elles recherchent des bougies désodorisantes et d’ambiance, motivées par l’aspect écologique, biologique et naturel du produit.",
+  "business_constraints": [
+    "Identité visuelle non fournie (pas de logo, couleurs, typographies)",
+    "Absence de CRM pour gérer la base de 600 contacts",
+    "Budget marketing mensuel/annuel non renseigné",
+    "Aucun financement externe prévu (levée de fonds non renseignée)",
+    "Statut juridique et répartition du capital non renseignés",
+    "Ressources de contenu et analyses concurrentielles absentes",
+    "Canal principal uniquement Facebook",
+    "Mots‑clés obligatoires à intégrer dans chaque contenu",
+    "Mot « cire d'abeille » à éviter absolument"
+  ],
+  "memory_confidence_score": 0.66
+}

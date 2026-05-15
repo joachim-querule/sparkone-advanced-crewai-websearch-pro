@@ -1,0 +1,54 @@
+{
+  "brand_name": "flam'nature",
+  "brand_values": [
+    "écologie",
+    "artisanat",
+    "naturel",
+    "bienveillance",
+    "qualité"
+  ],
+  "tone_of_voice": "bienveillant, naturel, rassurant, accessible",
+  "mandatory_keywords": [
+    "bougies parfumées",
+    "bougies aux parfums de grasse"
+  ],
+  "forbidden_keywords": [
+    "cire d'abeille"
+  ],
+  "allowed_claims": [
+    "produit écologique",
+    "fabriqué à partir de cire végétale (colza)",
+    "parfum de qualité",
+    "artisanat français",
+    "convient comme cadeau",
+    "prix accessible",
+    "respectueux de l'environnement",
+    "sans cire d'abeille"
+  ],
+  "forbidden_claims": [
+    "résultats garantis",
+    "première position Google garantie",
+    "chiffre d'affaires garanti",
+    "ROI garanti",
+    "publication automatique sans validation",
+    "bénéfice médical garanti",
+    "croissance garantie",
+    "prédire précisément le chiffre d'affaires",
+    "remplacer un expert-comptable",
+    "remplacer un avocat",
+    "garantir des leads",
+    "lancer des campagnes Ads avancées"
+  ],
+  "target_customer_summary": "Femmes de 35‑55 ans résidant en France, sensibles aux produits naturels et bio, intéressées par la décoration et les cadeaux, disposant d’un budget moyen de 20 à 60 € par commande, recherchant des bougies écologiques, parfumées aux essences de grasse et aux huiles essentielles.",
+  "business_constraints": [
+    "Mots‑clés obligatoires à intégrer dans chaque contenu",
+    "Mot‑clé interdit à éviter absolument",
+    "Absence d’identité visuelle fournie (couleurs, typographies, logo)",
+    "Pas de CRM en place pour la gestion de la base de 600 contacts",
+    "Budget marketing non renseigné (0 indiqué)",
+    "Aucun financement externe prévu",
+    "Statut juridique et informations légales non communiqués",
+    "Doit respecter les interdictions de promesses et de garanties du cadre SparkOne"
+  ],
+  "memory_confidence_score": 0.9
+}

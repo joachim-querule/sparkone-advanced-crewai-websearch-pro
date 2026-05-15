@@ -1,0 +1,32 @@
+{
+  "validation_status": "APPROVED",
+  "items_to_validate": [
+    "Quel est le slogan de votre marque ?",
+    "Quelle est la date exacte de lancement du site (jj/mm/aaaa) ?",
+    "Pouvez‑vous confirmer si l’adéquation produit‑marché a été validée ? (Oui/Non)",
+    "Quel est le chiffre d’affaires cible à moyen terme (3‑5 ans) ?",
+    "Pouvez‑vous préciser le délai prévu pour atteindre le point mort (break‑even) ?",
+    "Quel est le but du futur financement (si vous prévoyez une levée) ?",
+    "Quelle forme juridique avez‑vous choisi pour l’entreprise ?",
+    "Pouvez‑vous préciser la répartition du capital entre les fondateurs ?",
+    "Quelles sont les couleurs prévues pour votre identité visuelle ?",
+    "Quelles typographies envisagez‑vous d’utiliser ?",
+    "Avez‑vous des contenus existants (articles, vidéos, etc.) ou des concurrents à analyser ?",
+    "Quels sont vos budgets marketing mensuels et annuels prévus ?"
+  ],
+  "points_requiring_human_decision": [
+    "Arbitrer la contradiction concernant la validation du product‑market fit (déclaré \"market_validated\" mais indiqué comme non validé).",
+    "Arbitrer la contradiction sur l’objectif de chiffre d’affaires à moyen terme (0 indiqué vs 200 000 € attendu).",
+    "Valider la viabilité du modèle économique avec une marge brute de 2 € sur un prix de 25 € avant d’approuver le plan d’acquisition.",
+    "Confirmer que l’activité respecte la législation française et ne sera pas requalifiée comme jeu de pari (absence de mots interdits, conformité des primes)."
+  ],
+  "available_actions": [
+    "approve",
+    "request_revision",
+    "reject"
+  ],
+  "revision_prompt_template": "Veuillez fournir les informations manquantes ou confirmer les points en contradiction afin de finaliser le dossier :\n- Slogan de la marque\n- Date exacte de lancement du site (jj/mm/aaaa)\n- Confirmation de la validation du product‑market fit (Oui/Non)\n- Objectif de chiffre d’affaires à moyen terme (3‑5 ans)\n- Délai prévu pour atteindre le point mort (break‑even)\n- But et montant éventuel d’un futur financement\n- Forme juridique de l’entreprise\n- Répartition du capital entre les fondateurs\n- Couleurs et typographies prévues pour l’identité visuelle\n- Existence de contenus existants ou d’analyses concurrentielles\n- Budgets marketing mensuels et annuels prévus\n- Confirmation que l’activité est conforme à la réglementation française et ne constitue pas un jeu de pari.",
+  "human_validation_required": true,
+  "human_decision": "approve",
+  "validated_at": "2026-05-13T23:59:33.860677+00:00"
+}
